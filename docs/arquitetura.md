@@ -1,0 +1,29 @@
+# Arquitetura
+
+## Stack
+- Página única estática: `index.html`, `styles.css`, `main.js`, imagens em `img/` (WebP; `og-nelio-castro.jpg`
+  para compartilhamento). Sem build e sem dependências npm.
+- Fontes: Google Fonts (Anton, Inter Tight), carregadas no `<head>`.
+- Funções serverless da Vercel (Node, CommonJS, `fetch` nativo) em `api/`.
+- `vercel.json`: cabeçalhos de segurança, cache longo em `/img/*` e rewrite `/podcast/feed.xml` → `/api/podcast-feed`.
+- `.vercelignore`: não publica `tests/`, `docs/` nem os `.md`.
+
+## Funções
+| Rota | Arquivo | O que faz | Cache |
+|---|---|---|---|
+| `/api/podcast` | `api/podcast.js` | lê o feed RSS e devolve JSON com até 6 episódios para o player | 30 min na borda |
+| `/podcast/feed.xml` | `api/podcast-feed.js` | espelho do feed com autor e dono injetados (D-007) | 5 min |
+
+## Variáveis de ambiente (Vercel › Settings › Environment Variables)
+| Nome | Obrigatória | Uso |
+|---|---|---|
+| `PODCAST_OWNER_EMAIL` | sim | e-mail do dono no `itunes:owner` do espelho |
+| `PODCAST_FEED_URL` | não | feed lido pelo player (`/api/podcast`); padrão: muse.ai |
+| `PODCAST_SOURCE_FEED` | não | feed de origem do espelho; padrão: muse.ai |
+
+## Serviços externos
+- **muse.ai**: hospeda o podcast e o feed de origem
+  (`https://muse.ai/podcasts/feed/1479207105279081/8e5b3f41-c4fb-4b20-9dc0-94bd25d9f7f1`).
+- **WhatsApp** (`wa.me`): botão de contato com mensagem pronta. O número fica só no link.
+- **Instagram** e **LinkedIn**: só links de saída.
+- **GitHub**: `neliocastro/palestranteneliocastro`, conectado à Vercel.

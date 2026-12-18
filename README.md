@@ -8,6 +8,8 @@ Visual baseado no design system **NEXORA**: fundos que alternam entre creme
 das linhas de destaque, títulos em Inter Tight 800 maiúsculo, números em Anton
 e etiquetas em violeta.
 
+Documentação do projeto: [`CLAUDE.md`](CLAUDE.md) (índice), [`memoria.md`](memoria.md) e [`docs/`](docs/).
+
 ## Estrutura
 
 | Arquivo | O que é |

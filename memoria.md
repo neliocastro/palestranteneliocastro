@@ -1,0 +1,61 @@
+# Memória do projeto — palestranteneliocastro.com.br
+
+Histórico vivo de decisões e aprendizados. Só o que ajuda a continuidade: sem conversas e sem estado volátil
+(pendências ficam em `docs/pendencias.md`; o que está em produção, em `docs/operacao.md`).
+
+**Convenções**
+- IDs fixos: `D-` decisão aprovada, `R-` rejeitada, `P-` problema/lição. Nunca reutilize um ID.
+- Decisão não se apaga: quando mudar, marque `SUBSTITUÍDA por D-0xx` e mova para `docs/memoria-arquivo.md`.
+- Decisão nova com trade-off real ganha `docs/decisoes/D-0xx-titulo.md`; aqui fica o resumo com o link.
+- Limite: ~250 linhas. Datas em AAAA-MM-DD.
+
+---
+
+## Decisões aprovadas
+
+### Escopo e arquitetura
+- **D-001 (2026-12-18)** Site estático de página única, sem build, com funções serverless só onde precisa de
+  servidor. Motivo: simples de manter e de publicar na Vercel a partir do GitHub.
+- **D-002 (2026-12-18)** Visual pelo design system NEXORA (creme e preto esverdeado alternando por seção,
+  marca-texto lime, Inter Tight 800 maiúsculo, Anton nos números, violeta nas etiquetas). O wireframe
+  "Site palestrante Nélio Castro" definiu o conteúdo; o NEXORA, o visual.
+- **D-003 (2026-12-18)** Hospedagem na Vercel (plano Hobby), deploy automático: `main` = produção,
+  outras branches = preview. Domínio: palestranteneliocastro.com.br.
+
+### Conteúdo e contato
+- **D-004 (2026-12-18)** Contato só por botão "Fale comigo no WhatsApp" com mensagem pronta, mais o e-mail
+  de contato em linha pequena. Sem formulário e sem o número escrito na página.
+- **D-005 (2026-12-18)** Redes: só botões "Siga no Instagram" (lime) e "Siga no LinkedIn" (preto) sobre fundo
+  creme, sem setas, numa faixa antes do FAQ e no rodapé. Instagram @neliocastro; LinkedIn /in/neliocastro.
+- **D-006 (2026-12-18)** Seção do podcast "Resumo de IA" (diário, seg a sex de manhã) lê o feed RSS no
+  servidor (`/api/podcast`) e mostra o último episódio com player e os anteriores em lista.
+- **D-007 (2026-12-18)** Espelho do feed em `/podcast/feed.xml` (`api/podcast-feed.js`): busca a origem a cada
+  acesso, injeta `itunes:author` e `itunes:owner` no canal, aponta o `atom:link self` para a URL pública e não
+  toca nos episódios. E-mail do dono vem da variável `PODCAST_OWNER_EMAIL`, fora do repositório.
+- **D-008 (2026-12-18)** Depoimentos e logos de empresas do wireframe ficam fora até existirem reais. Seção de
+  blog removida até haver forma prática de publicar artigos.
+
+### Processo e documentação
+- **D-009 (2026-12-18)** Estrutura de documentação pelo Framework de Contexto: `CLAUDE.md` (índice) +
+  `memoria.md` + `docs/pendencias.md` + `docs/decisoes/` + `docs/arquitetura.md` + `docs/site.md` +
+  `docs/operacao.md` + `.agent-work/` (local) + `.gitignore`.
+
+---
+
+## Decisões rejeitadas
+- **R-001** Grade com os últimos posts do Instagram → exige conta profissional, app na Meta e token que vence
+  em 60 dias; o Nélio preferiu só o botão de seguir. (2026-12-18)
+- **R-002** Puxar artigos do LinkedIn automaticamente → o LinkedIn não libera posts de perfil pessoal para
+  terceiros e não tem RSS; raspagem quebra e vai contra os termos. (2026-12-18)
+- **R-003** Formulário de contato → o Nélio prefere o contato direto pelo WhatsApp, mais simples. (2026-12-18)
+- **R-004** Faixa de redes com fundo lime inteiro → contraste ruim na avaliação do Nélio. (2026-12-18)
+
+---
+
+## Problemas e lições
+Formato: problema → causa → regra que ficou.
+
+- **P-01 (2026-12-18)** Spotify for Creators recusou o feed do podcast → o feed do muse.ai não traz autor nem
+  e-mail do dono. Regra: submeter aos diretórios só o espelho `/podcast/feed.xml`, nunca a URL de origem.
+- **P-02 (2026-12-18)** O app Claude no GitHub não tinha acesso ao repositório novo → instalação com acesso
+  a repositórios selecionados. Regra: repositório novo precisa ser adicionado em Repository access do app.
