@@ -22,7 +22,8 @@ Registro.br; os registros ficam em registro.br › domínio › Configurar ender
 | A | (vazio / @) | `216.198.79.1` |
 | CNAME | www | `6df184bd61559a64.vercel-dns-017.com.` |
 
-Depois de salvar, conferir em Vercel › Settings › Domains (os dois ficam "Valid Configuration") e HTTPS nos
+Registros criados no registro.br em 2026-12-18 (a zona ficou cerca de 30 min "em transição" depois de ativar o
+modo avançado, e a Vercel validou em torno de 1h50 depois de salvar). Depois de salvar, conferir em Vercel › Settings › Domains (os dois ficam "Valid Configuration") e HTTPS nos
 dois endereços. Se a Vercel mostrar outros valores no futuro, valem os da Vercel.
 
 ## Rollback
@@ -33,3 +34,4 @@ Vercel › Deployments › deploy anterior de Production › Instant Rollback. D
 |---|---|---|---|
 | 2026-12-18 | `3c9d95b` | palestranteneliocastro.vercel.app | V1, ainda sem domínio próprio |
 | 2026-12-18 | `552e9a9` | palestranteneliocastro.vercel.app | espelho do feed + docs; `itunes:email` conferido em produção |
+| 2026-12-18 | `b1a2c97` | palestranteneliocastro.com.br | domínio próprio no ar: apex e www válidos na Vercel, www redireciona para o apex, HTTPS ok, feed 200 com 6 episódios, 1 author, 1 owner e e-mail |
