@@ -13,10 +13,17 @@
 3. **Redeploy** (Deployments › ⋯ › Redeploy): a variável só vale em deploy novo.
 
 ## Domínio
-1. Vercel › Settings › Domains › Add: `palestranteneliocastro.com.br` e `www.palestranteneliocastro.com.br`
-   (um redireciona para o outro).
-2. No registro.br, criar os registros DNS que a Vercel mostrar (A no domínio raiz, CNAME no www).
-3. Esperar a propagação e conferir HTTPS nos dois endereços.
+Configurado na Vercel em 2026-12-18: `palestranteneliocastro.com.br` (Production, principal) e
+`www.palestranteneliocastro.com.br` (redirect 308 para o principal). O domínio usa os servidores DNS do
+Registro.br; os registros ficam em registro.br › domínio › Configurar endereçamento › Modo avançado.
+
+| Tipo | Nome | Valor |
+|---|---|---|
+| A | (vazio / @) | `216.198.79.1` |
+| CNAME | www | `6df184bd61559a64.vercel-dns-017.com.` |
+
+Depois de salvar, conferir em Vercel › Settings › Domains (os dois ficam "Valid Configuration") e HTTPS nos
+dois endereços. Se a Vercel mostrar outros valores no futuro, valem os da Vercel.
 
 ## Rollback
 Vercel › Deployments › deploy anterior de Production › Instant Rollback. Depois, reverter o commit em `main`.

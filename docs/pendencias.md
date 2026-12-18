@@ -5,8 +5,8 @@
 > (decisão → `memoria.md`; procedimento → `operacao.md`). Revisado em 2026-12-18.
 
 ## Pendências
-- **Domínio palestranteneliocastro.com.br**: ainda não ligado ao projeto na Vercel. Falta: adicionar em
-  Settings › Domains e criar os registros DNS no registro.br (Nélio confirma no registro.br).
+- **Domínio palestranteneliocastro.com.br**: adicionado na Vercel em 2026-12-18 (apex principal, www com 308).
+  Falta: criar no registro.br os registros A e CNAME de `docs/operacao.md` e conferir HTTPS.
 - **Spotify for Creators**: submeter `https://palestranteneliocastro.com.br/podcast/feed.xml` depois do domínio
   no ar (Nélio faz).
 - **Feed definitivo do podcast**: o atual é o do muse.ai. Quando houver outro, trocar `PODCAST_FEED_URL` e
