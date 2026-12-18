@@ -50,9 +50,9 @@
       <ul class="nav-links">
         <li><a href="#sobre">Sobre</a></li>
         <li><a href="#temas">Temas</a></li>
+        <li><a href="#podcast">Podcast</a></li>
+        <li><a href="#instagram">Instagram</a></li>
         <li><a href="#galeria">Galeria</a></li>
-        <li><a href="#blog">Blog</a></li>
-        <li><a href="#faq">FAQ</a></li>
         <li><a href="#contato">Contato</a></li>
       </ul>
     </nav>
@@ -159,8 +159,33 @@
       </div>
     </section>
 
-    <!-- GALERIA (creme) -->
-    <section id="galeria" class="section" data-theme="light">
+    <!-- PODCAST (creme) -->
+    <section id="podcast" class="section" data-theme="light">
+      <div class="wrap podcast">
+        <div class="podcast-intro">
+          <img class="podcast-cover" src="/img/resumo-de-ia.webp" width="800" height="800" loading="lazy" alt="Capa do podcast Resumo de IA, por Nélio Castro">
+          <div>
+            <span class="tag">Podcast diário</span>
+            <h2 class="headline headline-sm">
+              <span class="line">Resumo</span>
+              <span class="line"><mark>de IA.</mark></span>
+            </h2>
+            <p class="body-text">De segunda a sexta, pela manhã, tudo de importante que rodou no mundo da IA, em poucos minutos e sem jargão.</p>
+            <a class="btn btn-outline" id="podcast-feed" href="https://muse.ai/podcasts/feed/1479207105279081/8e5b3f41-c4fb-4b20-9dc0-94bd25d9f7f1" target="_blank" rel="noopener">Assinar o feed (RSS)</a>
+          </div>
+        </div>
+        <div class="player-card" id="podcast-player" aria-live="polite">
+          <span class="eyebrow">Episódio mais recente</span>
+          <h3 class="ep-title" id="ep-title">Carregando episódios…</h3>
+          <p class="ep-meta" id="ep-meta"></p>
+          <audio id="ep-audio" controls preload="none" hidden></audio>
+          <ol class="ep-list" id="ep-list" aria-label="Episódios anteriores"></ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERIA (escuro) -->
+    <section id="galeria" class="section" data-theme="dark">
       <div class="wrap">
         <div class="section-head">
           <span class="eyebrow">Galeria</span>
@@ -180,6 +205,24 @@
             <img src="/img/palestra-salao-imobiliario.webp" width="616" height="822" loading="lazy" alt="Nélio Castro no palco do Salão Imobiliário, ao lado do totem do evento">
           </figure>
         </div>
+      </div>
+    </section>
+
+    <!-- INSTAGRAM (creme) -->
+    <section id="instagram" class="section" data-theme="light">
+      <div class="wrap">
+        <div class="section-head insta-head">
+          <div>
+            <span class="eyebrow">Instagram</span>
+            <h2 class="headline headline-sm">
+              <span class="line">Últimos posts</span>
+              <span class="line">no <mark>@neliocastro.</mark></span>
+            </h2>
+          </div>
+          <a class="btn btn-lime" href="https://www.instagram.com/neliocastro/" target="_blank" rel="noopener">Seguir no Instagram <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+        <ul class="insta-grid" id="insta-grid" hidden></ul>
+        <p class="insta-empty" id="insta-empty">Dicas práticas de IA, bastidores das palestras e os carrosséis sobre inovação, tecnologia e produtividade estão todos no perfil <a href="https://www.instagram.com/neliocastro/" target="_blank" rel="noopener">@neliocastro</a>.</p>
       </div>
     </section>
 
