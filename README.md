@@ -14,18 +14,18 @@ e etiquetas em violeta.
 |---|---|
 | `index.html` | Todo o conteúdo do site |
 | `styles.css` | Tokens do NEXORA e estilos |
-| `main.js` | Formulário de contato (abre o WhatsApp) e player do podcast |
+| `main.js` | Player do podcast |
 | `api/podcast.js` | Função da Vercel que lê o feed RSS do Resumo de IA e devolve os episódios |
 | `img/` | Fotos (WebP) e imagem de compartilhamento (`og-nelio-castro.jpg`) |
 | `vercel.json` | Cabeçalhos de segurança e cache |
 
 ## Links e contatos
 
-Para trocar, procure e substitua no `index.html` (e o WhatsApp também no `main.js`):
+Para trocar, procure e substitua no `index.html`:
 
 - Instagram: `https://www.instagram.com/neliocastro/`
 - LinkedIn: `https://www.linkedin.com/in/neliocastro/`
-- WhatsApp: `5571992005271`
+- WhatsApp: `5571992005271` (só nos links do botão, não aparece escrito na página)
 - Email: `contato@palestranteneliocastro.com.br`
 
 ## Podcast Resumo de IA
