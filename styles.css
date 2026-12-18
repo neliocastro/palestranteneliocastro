@@ -322,22 +322,14 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 .ep-btn:hover .t { text-decoration: underline; }
 
 /* Instagram */
-#instagram { padding: 64px 0; }
-.headline-xs { font-size: clamp(26px, 3vw, 40px); margin: 0; }
-.insta-head .eyebrow { margin-bottom: 12px; }
-.insta-head { margin-bottom: var(--space-4); align-items: center; }
-.insta-head { max-width: none; display: flex; justify-content: space-between; align-items: flex-end; gap: var(--space-4); flex-wrap: wrap; }
-.insta-head .headline { margin-bottom: 0; }
-.insta-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; }
-.insta-grid a { display: block; position: relative; border-radius: 12px; overflow: hidden; aspect-ratio: 1; background: #E9E1D5; }
-.insta-grid img { width: 100%; height: 100%; object-fit: cover; }
-.insta-grid a:focus-visible { outline-offset: 2px; }
-.insta-grid .kind {
-  position: absolute; top: 8px; right: 8px; background: #0C1110; color: #F5F3EC;
-  font-size: 11px; font-weight: 700; letter-spacing: 0.06em; padding: 3px 7px; text-transform: uppercase;
-}
-.insta-empty { max-width: 720px; font-size: 17px; color: var(--ink-muted); margin: 0; }
-.insta-empty a { font-weight: 700; color: var(--ink); text-decoration-color: var(--lime); text-decoration-thickness: 3px; }
+.insta-band { padding: 56px 0; }
+.insta-row { display: flex; align-items: center; justify-content: space-between; gap: var(--space-6); flex-wrap: wrap; }
+.insta-row .eyebrow { margin-bottom: 8px; }
+.insta-title { margin: 0 0 8px; font-size: 28px; line-height: 1.1; font-weight: 800; letter-spacing: -0.02em; }
+.insta-title mark { background: var(--lime); color: var(--on-lime); padding: 0 6px; }
+.insta-text { margin: 0; max-width: 560px; font-size: 17px; color: var(--ink-muted); }
+.btn-lg { font-size: 22px; padding: 24px 36px; gap: 14px; }
+.btn-lg .arrow { width: 34px; height: 34px; font-size: 18px; }
 
 /* Responsivo */
 @media (max-width: 1080px) {
@@ -351,7 +343,6 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
   .about-photo { max-width: 420px; }
   .posts { grid-template-columns: 1fr; }
   .podcast { grid-template-columns: 1fr; gap: var(--space-6); }
-  .insta-grid { grid-template-columns: repeat(3, 1fr); }
   .gallery { grid-template-columns: 1fr 1fr; }
   .gallery .tall { grid-column: span 2; }
   .gallery .tall img { aspect-ratio: 4 / 3; object-position: center 25%; }
@@ -360,7 +351,8 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
   :root { --margin: 20px; }
   body { font-size: 17px; }
   .section { padding: 64px 0; }
-  #instagram { padding: 48px 0; }
+  .insta-band { padding: 48px 0; }
+  .btn-lg { width: 100%; font-size: 19px; padding: 20px 24px; }
   .site-header { padding: 12px var(--margin); gap: 8px; }
   .wordmark { font-size: 20px; }
   .header-actions .btn-sm { padding: 10px 14px; font-size: 13px; }
@@ -370,7 +362,6 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
   .podcast-intro { grid-template-columns: 1fr; }
   .podcast-cover { max-width: 220px; }
   .player-card { padding: 24px; }
-  .insta-grid { grid-template-columns: repeat(2, 1fr); }
   .temas li { padding: 28px; }
   .gallery { grid-template-columns: 1fr; }
   .gallery .tall { grid-column: auto; }
