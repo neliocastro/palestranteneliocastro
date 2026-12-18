@@ -53,3 +53,21 @@ test("C-05: sem e-mail configurado, owner sai só com o nome", () => {
   assert.ok(out.includes("<itunes:owner><itunes:name>Nélio Castro</itunes:name></itunes:owner>"));
   assert.ok(!out.includes("<itunes:email>"));
 });
+
+test("C-09: idioma do canal vira pt-BR (troca ou insere), um só", () => {
+  const com = fixFeed(COMPLETO.replace("<title>", "<language>en-us</language><title>"), EMAIL);
+  assert.equal(count(head(com), /<language>/g), 1);
+  assert.ok(head(com).includes("<language>pt-BR</language>"));
+  assert.ok(!head(com).includes("en-us"));
+  const sem = head(fixFeed(MINIMO, EMAIL));
+  assert.ok(sem.includes("<channel><language>pt-BR</language>"));
+});
+
+test("C-10: categorias antigas saem e ficam só Technology e Business", () => {
+  const velho = COMPLETO.replace("<title>", '<itunes:category text="News"><itunes:category text="Tech News"/></itunes:category><itunes:category text="Arts"/><title>');
+  const out = head(fixFeed(velho, EMAIL));
+  assert.equal(count(out, /<itunes:category\b/g), 2);
+  assert.ok(out.includes('<itunes:category text="Technology"/><itunes:category text="Business"/>'));
+  assert.ok(!/News|Arts|<\/itunes:category>/.test(out));
+  assert.equal(items(fixFeed(velho, EMAIL)), items(velho));
+});

@@ -12,7 +12,7 @@
 | Rota | Arquivo | O que faz | Cache |
 |---|---|---|---|
 | `/api/podcast` | `api/podcast.js` | lê o feed RSS e devolve JSON com até 6 episódios para o player | 30 min na borda |
-| `/podcast/feed.xml` | `api/podcast-feed.js` | espelho do feed com autor e dono injetados (D-007) | 5 min |
+| `/podcast/feed.xml` | `api/podcast-feed.js` | espelho do feed com autor, dono, idioma pt-BR e categorias injetados (D-007) | 5 min |
 
 ## Variáveis de ambiente (Vercel › Settings › Environment Variables)
 | Nome | Obrigatória | Uso |

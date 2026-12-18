@@ -1,7 +1,7 @@
 // GET /podcast/feed.xml  (rewrite em vercel.json para /api/podcast-feed)
 // Espelho do feed RSS do podcast "Resumo de IA por Nélio Castro".
 // Busca o feed original a cada acesso (com cache curto), injeta autor e
-// e-mail do dono no cabeçalho do canal e devolve o XML corrigido. Os
+// e-mail do dono, idioma pt-BR e categorias no cabeçalho do canal e devolve o XML corrigido. Os
 // episódios (<item>) não são alterados. Sem parser: só substituição de
 // texto no trecho antes do primeiro <item>.
 //
@@ -29,6 +29,10 @@ function ownerBlock(email) {
   );
 }
 
+// Metadados que a Apple exige no canal: idioma pt-BR e duas categorias.
+const LANGUAGE = "<language>pt-BR</language>";
+const CATEGORIES = '<itunes:category text="Technology"/><itunes:category text="Business"/>';
+
 function fixFeed(xml, email) {
   // Separa o cabeçalho (até o primeiro <item>) dos episódios.
   const m = xml.match(/<item[\s>]/i);
@@ -42,6 +46,18 @@ function fixFeed(xml, email) {
     .replace(/<itunes:author\b[^>]*>[\s\S]*?<\/itunes:author>/gi, "")
     .replace(/<itunes:owner\b[^>]*\/>/gi, "")
     .replace(/<itunes:owner\b[^>]*>[\s\S]*?<\/itunes:owner>/gi, "");
+
+  // 1b. Remove <language> e itunes:category existentes (inclusive categorias aninhadas).
+  head = head
+    .replace(/<language\b[^>]*\/>/gi, "")
+    .replace(/<language\b[^>]*>[\s\S]*?<\/language>/gi, "")
+    .replace(/<itunes:category\b[^>]*\/>/gi, "");
+  let antes;
+  do {
+    antes = head;
+    head = head.replace(/<itunes:category\b[^>]*>[\s\S]*?<\/itunes:category>/gi, "");
+  } while (head !== antes);
+  head = head.replace(/<\/itunes:category>/gi, "");
 
   // 2. Garante xmlns:itunes na tag <rss>.
   head = head.replace(/<rss\b[^>]*>/i, (tag) =>
@@ -65,8 +81,8 @@ function fixFeed(xml, email) {
     );
   }
 
-  // 4. Insere autor e dono logo após a abertura de <channel>.
-  head = head.replace(/<channel\b[^>]*>/i, (tag) => tag + ownerBlock(email) + selfLink);
+  // 4. Insere idioma, autor, dono e categorias logo após a abertura de <channel>.
+  head = head.replace(/<channel\b[^>]*>/i, (tag) => tag + LANGUAGE + ownerBlock(email) + CATEGORIES + selfLink);
 
   return head + items;
 }

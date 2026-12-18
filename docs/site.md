@@ -27,6 +27,8 @@ Mudou o comportamento? Atualize o cenário e o teste no mesmo commit. Rodar: `no
 | C-03 | o feed tem ou não `atom:link rel="self"` | o self aponta para palestranteneliocastro.com.br/podcast/feed.xml | `tests/podcast-feed.test.js::C-03` |
 | C-04 | a tag `<rss>` não declara `xmlns:itunes` | o namespace é adicionado, sem duplicar quando já existe | `tests/podcast-feed.test.js::C-04` |
 | C-05 | `PODCAST_OWNER_EMAIL` não está configurada | `itunes:owner` sai só com o nome | `tests/podcast-feed.test.js::C-05` |
+| C-09 | o canal tem outro `<language>` ou nenhum | sai um único `<language>pt-BR</language>` | `tests/podcast-feed.test.js::C-09` |
+| C-10 | o canal tem `itunes:category` (inclusive aninhada) | saem as antigas e ficam só Technology e Business; episódios intactos | `tests/podcast-feed.test.js::C-10` |
 | C-06 | a origem do feed falha | `/podcast/feed.xml` responde 502 com texto simples | **sem teste** |
 | C-07 | `/api/podcast` falha | a seção mostra "Novos episódios toda manhã" e o link do feed | **sem teste** |
 | C-08 | alguém abre a página | o número de WhatsApp não aparece escrito, só no link do botão | **sem teste** |

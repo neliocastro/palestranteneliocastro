@@ -31,7 +31,7 @@ Histórico vivo de decisões e aprendizados. Só o que ajuda a continuidade: sem
   servidor (`/api/podcast`) e mostra o último episódio com player e os anteriores em lista.
 - **D-007 (2026-12-18)** Espelho do feed em `/podcast/feed.xml` (`api/podcast-feed.js`): busca a origem a cada
   acesso, injeta `itunes:author` e `itunes:owner` no canal, aponta o `atom:link self` para a URL pública e não
-  toca nos episódios. E-mail do dono vem da variável `PODCAST_OWNER_EMAIL`, fora do repositório.
+  toca nos episódios. Também força `<language>pt-BR</language>` e as categorias Technology e Business (exigência da Apple, pedido do Nélio em 2026-12-18). E-mail do dono vem da variável `PODCAST_OWNER_EMAIL`, fora do repositório.
 - **D-010 (2026-12-18)** Textos aprovados pelo Nélio. Cargo: "Especialista em Dados & IA e Gerente de Produtos
   Digitais" (na Rede Bahia). Quatro temas, nesta ordem: IA na Prática para Gestores (ESPM), Assistentes
   Virtuais na Prática, Gestão de Redes Sociais com IA, O Presente & Futuro da IA (nesta ordem das palavras;
