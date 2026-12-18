@@ -28,7 +28,7 @@ Para trocar, procure e substitua no `index.html`:
 
 - Instagram: `https://www.instagram.com/neliocastro/`
 - LinkedIn: `https://www.linkedin.com/in/neliocastro/`
-- WhatsApp: `5571992005271` (só nos links do botão, não aparece escrito na página)
+- WhatsApp: procure por `wa.me` (só nos links do botão; o número não aparece escrito na página nem nos docs)
 - Email: `contato@palestranteneliocastro.com.br`
 
 ## Podcast Resumo de IA

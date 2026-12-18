@@ -56,5 +56,8 @@ Os docs descrevem. Se código, memória e docs divergirem, **pare e avise**: nã
 ## Pegadinhas do ambiente
 - Variável de ambiente nova na Vercel só vale no próximo deploy: faça redeploy depois de criar.
 - A Vercel pede passkey em ações sensíveis: só o Nélio confirma.
-- A rede do agente na nuvem não alcança muse.ai nem vercel.app: teste feed e preview pelo navegador do Nélio.
+- A rede do agente na nuvem não alcança muse.ai, vercel.app, o domínio do site nem DNS público: teste feed,
+  preview e domínio pelo navegador do Nélio.
+- DNS no registro.br: depois de ativar o modo avançado, a zona fica ~30 min "em transição"; a propagação levou
+  ~1h50 (P-03). Só mexa em DNS com aprovação explícita.
 - Cache: `/podcast/feed.xml` e `/api/podcast` ficam em cache na borda (5 e 30 min).

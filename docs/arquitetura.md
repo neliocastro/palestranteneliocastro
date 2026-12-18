@@ -27,3 +27,5 @@
 - **WhatsApp** (`wa.me`): botão de contato com mensagem pronta. O número fica só no link.
 - **Instagram** e **LinkedIn**: só links de saída.
 - **GitHub**: `neliocastro/palestranteneliocastro`, conectado à Vercel.
+- **Registro.br**: registro do domínio e DNS (modo avançado). Registros no `docs/operacao.md`.
+- **Vercel**: hospedagem e certificado HTTPS automático do domínio.

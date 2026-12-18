@@ -5,14 +5,21 @@
 > (decisão → `memoria.md`; procedimento → `operacao.md`). Revisado em 2026-12-18.
 
 ## Pendências
-- **Spotify for Creators**: submeter `https://palestranteneliocastro.com.br/podcast/feed.xml` (Nélio faz; o
-  domínio já está no ar).
-- **Feed definitivo do podcast**: o atual é o do muse.ai. Quando houver outro, trocar `PODCAST_FEED_URL` e
-  `PODCAST_SOURCE_FEED` na Vercel e fazer redeploy.
-- **Caixa contato@palestranteneliocastro.com.br**: não confirmado se existe. Falta: Nélio confirmar ou trocar.
-- **Depoimentos e logos de clientes**: aguardando material real do Nélio (D-008).
+- **Spotify for Creators** (Nélio): cadastrar `https://palestranteneliocastro.com.br/podcast/feed.xml` (nunca a
+  URL de origem do muse.ai, P-01) e acompanhar a aprovação. Ele ajusta o podcast depois; não mexer no espelho
+  do feed sem pedido dele.
+- **Feed definitivo do podcast** (Nélio): o atual é o do muse.ai. Quando houver outro, trocar `PODCAST_FEED_URL`
+  e `PODCAST_SOURCE_FEED` na Vercel e fazer redeploy.
+- **Caixa contato@palestranteneliocastro.com.br** (Nélio): não confirmado se existe. Confirmar ou trocar o
+  e-mail exibido no site.
+- **Depoimentos e logos de clientes** (Nélio): aguardando material real (D-008).
+- **Artigos / blog** (Nélio decide): definir uma forma prática de publicar; a seção foi removida (D-008, R-002).
+- **Consultoria**: saiu da lista de temas (D-010), mas o FAQ ainda cita consultoria. Perguntar ao Nélio se
+  mantém a pergunta do FAQ e o e-mail de contato como estão.
+- **Testes que faltam**: cenários C-06, C-07 e C-08 de `docs/site.md` estão sem teste automatizado.
+- **Sugestão (não pedida)**: enviar o `sitemap.xml` ao Google Search Console e conferir a prévia de
+  compartilhamento (WhatsApp, LinkedIn). Só com o OK do Nélio.
 
 ## Próximos passos
-1. (feito em 2026-12-18) Domínio no ar e espelho do feed conferido em produção.
-2. Submeter o feed ao Spotify e acompanhar a aprovação.
-3. Decidir como publicar artigos (volta da seção de blog).
+1. Nélio cadastra o feed no Spotify e acompanha a aprovação.
+2. Resolver as pendências acima conforme o Nélio mandar material ou decisão.

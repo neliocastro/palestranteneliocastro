@@ -3,7 +3,11 @@
 Ordem das seções e tema de fundo (NEXORA, alternando): hero (escuro) › sobre (creme) › temas (escuro) ›
 podcast (creme) › galeria (escuro) › redes (creme) › FAQ (creme) › contato (escuro) › rodapé (creme).
 
-- **Hero**: título com marca-texto, botões "Contratar palestra" (vai para o contato) e "Ver temas".
+- **Hero**: título com marca-texto, texto de apoio ("...como usar dados e IA no dia a dia e no ambiente de
+  trabalho"), botões "Contratar palestra" (vai para o contato) e "Ver temas", e destaques (30+ anos, Rede Bahia
+  com o cargo, ESPM).
+- **Sobre**: texto e etiquetas com o cargo "Especialista em Dados & IA e Gerente de Produtos Digitais" (D-010).
+- **Temas**: quatro cursos e palestras numerados 01 a 04 (D-010). O título aparece em maiúsculas por CSS.
 - **Podcast**: capa, player do episódio mais recente e lista dos anteriores, vindos de `/api/podcast`.
   O botão "Assinar o feed (RSS)" aponta para `/podcast/feed.xml`.
 - **Redes**: botões "Siga no Instagram" e "Siga no LinkedIn" (D-005). Repetidos no rodapé.

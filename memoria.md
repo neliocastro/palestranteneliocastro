@@ -32,8 +32,19 @@ Histórico vivo de decisões e aprendizados. Só o que ajuda a continuidade: sem
 - **D-007 (2026-12-18)** Espelho do feed em `/podcast/feed.xml` (`api/podcast-feed.js`): busca a origem a cada
   acesso, injeta `itunes:author` e `itunes:owner` no canal, aponta o `atom:link self` para a URL pública e não
   toca nos episódios. E-mail do dono vem da variável `PODCAST_OWNER_EMAIL`, fora do repositório.
+- **D-010 (2026-12-18)** Textos aprovados pelo Nélio. Cargo: "Especialista em Dados & IA e Gerente de Produtos
+  Digitais" (na Rede Bahia). Quatro temas, nesta ordem: IA na Prática para Gestores (ESPM), Assistentes
+  Virtuais na Prática, Gestão de Redes Sociais com IA, O Presente & Futuro da IA (nesta ordem das palavras;
+  ele confirmou). Os temas antigos "IA para Iniciantes" e "Consultoria em IA & Transformação Digital" saíram da
+  lista. O texto exato fica em `index.html`.
 - **D-008 (2026-12-18)** Depoimentos e logos de empresas do wireframe ficam fora até existirem reais. Seção de
   blog removida até haver forma prática de publicar artigos.
+
+### Domínio
+- **D-011 (2026-12-18)** Domínio palestranteneliocastro.com.br: o endereço sem www é o principal; o www
+  redireciona (308) para ele. DNS fica nos servidores do Registro.br, em modo avançado, com A `@` → 216.198.79.1
+  e CNAME `www` → valor que a Vercel mostra em Settings › Domains (ver `docs/operacao.md`). No ar desde
+  2026-12-18.
 
 ### Processo e documentação
 - **D-009 (2026-12-18)** Estrutura de documentação pelo Framework de Contexto: `CLAUDE.md` (índice) +
@@ -57,5 +68,10 @@ Formato: problema → causa → regra que ficou.
 
 - **P-01 (2026-12-18)** Spotify for Creators recusou o feed do podcast → o feed do muse.ai não traz autor nem
   e-mail do dono. Regra: submeter aos diretórios só o espelho `/podcast/feed.xml`, nunca a URL de origem.
+- **P-03 (2026-12-18)** A zona DNS do registro.br não aceitou edição logo depois de ativar o modo avançado →
+  o painel deixa o domínio "em transição" por cerca de 30 min. Regra: ative o modo avançado, espere e só depois
+  crie os registros. A Vercel validou cerca de 1h50 depois de salvar: não refaça os registros nesse intervalo.
+- **P-04 (2026-12-18)** O agente na nuvem não conseguiu abrir o domínio novo nem consultar DNS público →
+  a rede dele só libera hosts permitidos. Regra: confira o domínio pelo Chrome do Nélio ou peça a ele.
 - **P-02 (2026-12-18)** O app Claude no GitHub não tinha acesso ao repositório novo → instalação com acesso
   a repositórios selecionados. Regra: repositório novo precisa ser adicionado em Repository access do app.
