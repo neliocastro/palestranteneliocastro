@@ -15,6 +15,7 @@ e etiquetas em violeta.
 | `index.html` | Todo o conteúdo do site |
 | `styles.css` | Tokens do NEXORA e estilos |
 | `main.js` | Player do podcast |
+| `api/podcast-feed.js` | Espelho corrigido do feed em `/podcast/feed.xml` |
 | `api/podcast.js` | Função da Vercel que lê o feed RSS do Resumo de IA e devolve os episódios |
 | `img/` | Fotos (WebP) e imagem de compartilhamento (`og-nelio-castro.jpg`) |
 | `vercel.json` | Cabeçalhos de segurança e cache |
@@ -35,6 +36,19 @@ com player e os anteriores em lista. Para trocar o feed (por exemplo, quando o
 feed definitivo estiver pronto), crie na Vercel a variável de ambiente
 `PODCAST_FEED_URL` com a nova URL e faça um redeploy. Sem a variável, usa o
 feed atual do muse.ai. A lista é atualizada a cada 30 minutos.
+
+## Espelho do feed do podcast
+
+`/podcast/feed.xml` (função `api/podcast-feed.js`, via rewrite no
+`vercel.json`) busca o feed original do muse.ai a cada acesso (cache de
+5 minutos), coloca autor e e-mail do dono no cabeçalho do canal, aponta o
+`atom:link rel="self"` para `https://palestranteneliocastro.com.br/podcast/feed.xml`
+e entrega o XML. Os episódios não são alterados. É esse endereço que vai
+para o Spotify for Creators e outros diretórios.
+
+Variáveis de ambiente na Vercel:
+- `PODCAST_OWNER_EMAIL` (obrigatória): e-mail do dono do podcast.
+- `PODCAST_SOURCE_FEED` (opcional): troca o feed de origem.
 
 ## Publicar na Vercel
 

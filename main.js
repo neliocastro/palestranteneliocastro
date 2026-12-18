@@ -4,7 +4,6 @@
   var meta = document.getElementById("ep-meta");
   var audio = document.getElementById("ep-audio");
   var list = document.getElementById("ep-list");
-  var feedLink = document.getElementById("podcast-feed");
   if (!title) return;
 
   function fmtDate(str) {
@@ -46,7 +45,6 @@
   fetch("/api/podcast")
     .then(function (r) { if (!r.ok) throw new Error(); return r.json(); })
     .then(function (data) {
-      if (data.feed && feedLink) feedLink.href = data.feed;
       var eps = data.episodes || [];
       if (!eps.length) return fallback();
       eps.forEach(function (ep, i) {
