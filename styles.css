@@ -233,20 +233,6 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 .gallery figure:hover img { filter: none; }
 @media (prefers-reduced-motion: reduce) { .gallery img { transition: none; } }
 
-/* Blog */
-.posts { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-4); }
-.post { background: var(--surface-raised); border-radius: var(--radius-md); overflow: hidden; display: flex; flex-direction: column; }
-.post-art {
-  height: 160px; display: flex; align-items: flex-end; padding: 20px 24px;
-  background-color: #1E2623;
-  background-image: radial-gradient(circle, var(--dot) 1.5px, transparent 1.6px);
-  background-size: 24px 24px;
-}
-.post-art span { font-family: var(--font-display); font-size: 64px; line-height: 0.9; color: var(--lime); }
-.post-body { padding: 24px; display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
-.post h3 { margin: 0; font-size: 20px; line-height: 1.25; font-weight: 800; }
-.post p { margin: 0; color: var(--ink-muted); font-size: 16px; }
-
 /* FAQ */
 .faq { border-top: 2px solid var(--rule); }
 .faq details { border-bottom: 2px solid var(--rule); }
@@ -321,15 +307,18 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 .ep-btn[aria-current="true"] .t { color: var(--lime); }
 .ep-btn:hover .t { text-decoration: underline; }
 
-/* Instagram */
-.insta-band { padding: 56px 0; }
-.insta-row { display: flex; align-items: center; justify-content: space-between; gap: var(--space-6); flex-wrap: wrap; }
-.insta-row .eyebrow { margin-bottom: 8px; }
-.insta-title { margin: 0 0 8px; font-size: 28px; line-height: 1.1; font-weight: 800; letter-spacing: -0.02em; }
-.insta-title mark { background: var(--lime); color: var(--on-lime); padding: 0 6px; }
-.insta-text { margin: 0; max-width: 560px; font-size: 17px; color: var(--ink-muted); }
-.btn-lg { font-size: 22px; padding: 24px 36px; gap: 14px; }
+/* Faixa de redes sociais */
+.social-band { background: var(--lime); color: var(--on-lime); padding: 56px 0; }
+.social-row { display: flex; align-items: center; justify-content: center; gap: var(--space-3); flex-wrap: wrap; }
+.btn-lg { font-size: 22px; padding: 24px 36px; gap: 14px; min-width: 340px; }
 .btn-lg .arrow { width: 34px; height: 34px; font-size: 18px; }
+.btn-dark { background: #0C1110; color: #F5F3EC; }
+.btn-dark .arrow { background: var(--lime); color: var(--on-lime); }
+.btn-dark:hover { background: #232B28; }
+.btn-cream { background: #FBF3E8; color: #14150E; border-color: #14150E; }
+.btn-cream .arrow { background: #14150E; color: #FBF3E8; }
+.btn-cream:hover { background: #FFFFFF; }
+.social-band :focus-visible { outline-color: #14150E; }
 
 /* Responsivo */
 @media (max-width: 1080px) {
@@ -341,7 +330,6 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
   .hero-grid, .two-col, .contact { grid-template-columns: 1fr; gap: var(--space-6); }
   .hero-photo { max-width: 420px; }
   .about-photo { max-width: 420px; }
-  .posts { grid-template-columns: 1fr; }
   .podcast { grid-template-columns: 1fr; gap: var(--space-6); }
   .gallery { grid-template-columns: 1fr 1fr; }
   .gallery .tall { grid-column: span 2; }
@@ -351,8 +339,8 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
   :root { --margin: 20px; }
   body { font-size: 17px; }
   .section { padding: 64px 0; }
-  .insta-band { padding: 48px 0; }
-  .btn-lg { width: 100%; font-size: 19px; padding: 20px 24px; }
+  .social-band { padding: 40px 0; }
+  .btn-lg { width: 100%; min-width: 0; font-size: 19px; padding: 20px 24px; }
   .site-header { padding: 12px var(--margin); gap: 8px; }
   .wordmark { font-size: 20px; }
   .header-actions .btn-sm { padding: 10px 14px; font-size: 13px; }
