@@ -308,17 +308,15 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 .ep-btn:hover .t { text-decoration: underline; }
 
 /* Faixa de redes sociais */
-.social-band { background: var(--lime); color: var(--on-lime); padding: 56px 0; }
+.social-band { padding: 64px 0 0; }
+.social-band .social-row { padding-bottom: 64px; border-bottom: 2px solid var(--rule); }
+.social-band + #faq { padding-top: 72px; }
 .social-row { display: flex; align-items: center; justify-content: center; gap: var(--space-3); flex-wrap: wrap; }
 .btn-lg { font-size: 22px; padding: 24px 36px; gap: 14px; min-width: 340px; }
 .btn-lg .arrow { width: 34px; height: 34px; font-size: 18px; }
 .btn-dark { background: #0C1110; color: #F5F3EC; }
 .btn-dark .arrow { background: var(--lime); color: var(--on-lime); }
 .btn-dark:hover { background: #232B28; }
-.btn-cream { background: #FBF3E8; color: #14150E; border-color: #14150E; }
-.btn-cream .arrow { background: #14150E; color: #FBF3E8; }
-.btn-cream:hover { background: #FFFFFF; }
-.social-band :focus-visible { outline-color: #14150E; }
 
 /* Responsivo */
 @media (max-width: 1080px) {
@@ -339,7 +337,8 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
   :root { --margin: 20px; }
   body { font-size: 17px; }
   .section { padding: 64px 0; }
-  .social-band { padding: 40px 0; }
+  .social-band { padding: 48px 0 0; }
+  .social-band .social-row { padding-bottom: 48px; }
   .btn-lg { width: 100%; min-width: 0; font-size: 19px; padding: 20px 24px; }
   .site-header { padding: 12px var(--margin); gap: 8px; }
   .wordmark { font-size: 20px; }
