@@ -35,12 +35,17 @@ const CATEGORIES = '<itunes:category text="Technology"/><itunes:category text="B
 
 // Descrições vindas da origem com o marcador "AI Generated".
 const DEFAULT_DESC =
-  "Resumo diário do que saiu de mais importante nas newsletters de inteligência artificial, com a curadoria de Nélio Castro. " +
+  "Resumo diário do que saiu de mais importante em inteligência artificial, com a curadoria de Nélio Castro. " +
   "Inovação, tecnologia, IA no ambiente corporativo e transformação digital. " +
   "Siga @neliocastro no Instagram: https://www.instagram.com/neliocastro";
 const SHOW_DESC_OLD = /Todo dia, Alex e Lia, assistentes do Nélio Castro, resumem o que saiu de mais importante nas newsletters de inteligência artificial\./g;
 const SHOW_DESC_NEW =
-  "Todo dia, um resumo do que saiu de mais importante nas newsletters de inteligência artificial, com a curadoria de Nélio Castro.";
+  "Todo dia, um resumo do que saiu de mais importante em inteligência artificial, com a curadoria de Nélio Castro.";
+// Sem o termo "newsletter" nas descrições.
+const NEWSLETTER_RULES = [
+  [/resumem as newsletters de IA de/g, "resumem o que saiu de mais importante em IA em"],
+  [/nas newsletters de inteligência artificial/g, "em inteligência artificial"],
+];
 
 // Aplica as regras a um <description> ou <itunes:summary> (texto puro ou CDATA).
 function cleanDescription(inner) {
@@ -53,6 +58,7 @@ function cleanDescription(inner) {
   } else {
     text = text.replace(/\s*AI Generated\s*$/, ""); // placeholder no fim: remove
     text = text.replace(SHOW_DESC_OLD, SHOW_DESC_NEW);
+    for (const [from, to] of NEWSLETTER_RULES) text = text.replace(from, to);
   }
   return pre + text + post;
 }

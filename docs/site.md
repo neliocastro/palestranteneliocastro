@@ -31,7 +31,8 @@ Mudou o comportamento? Atualize o cenário e o teste no mesmo commit. Rodar: `no
 | C-10 | o canal tem `itunes:category` (inclusive aninhada) | saem as antigas e ficam só Technology e Business; episódios intactos | `tests/podcast-feed.test.js::C-10` |
 | C-11 | `<description>` ou `<itunes:summary>` é só "AI Generated" | vira o texto padrão do programa (texto puro ou CDATA) | `tests/podcast-feed.test.js::C-11` |
 | C-12 | "AI Generated" aparece no fim de uma descrição com texto real | o marcador sai e o resto fica | `tests/podcast-feed.test.js::C-12` |
-| C-13 | a descrição do programa cita "Alex e Lia" | a frase é trocada por "um resumo ... com a curadoria de Nélio Castro" | `tests/podcast-feed.test.js::C-13` |
+| C-13 | a descrição do programa cita "Alex e Lia" | a frase é trocada por "um resumo do que saiu de mais importante em inteligência artificial, com a curadoria de Nélio Castro" | `tests/podcast-feed.test.js::C-13` |
+| C-14 | uma descrição cita "newsletter(s)" | "resumem as newsletters de IA de" e "nas newsletters de inteligência artificial" são reescritas e o termo some | `tests/podcast-feed.test.js::C-14` |
 | C-06 | a origem do feed falha | `/podcast/feed.xml` responde 502 com texto simples | **sem teste** |
 | C-07 | `/api/podcast` falha | a seção mostra "Novos episódios toda manhã" e o link do feed | **sem teste** |
 | C-08 | alguém abre a página | o número de WhatsApp não aparece escrito, só no link do botão | **sem teste** |
