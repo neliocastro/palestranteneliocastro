@@ -30,6 +30,8 @@ Os docs descrevem. Se código, memória e docs divergirem, **pare e avise**: nã
 4. Decisão não se apaga: marque como substituída e mova para `docs/memoria-arquivo.md`.
 5. Não invente fatos (depoimentos, clientes, números): conteúdo de exemplo não vai para produção (D-008).
 6. Decisão aprovada: atualize o `memoria.md` e o doc afetado no mesmo commit.
+7. Toda mudança no site ou no feed atualiza no mesmo commit os docs afetados (`CLAUDE.md`, `memoria.md`,
+   `docs/`) e o `docs/pendencias.md`. Pedido do Nélio em 2026-12-18.
 
 ## Fluxo de trabalho
 1. Ler `docs/pendencias.md` e, se houver, o journal em `.agent-work/`.

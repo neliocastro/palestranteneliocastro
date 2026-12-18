@@ -2,12 +2,15 @@
 
 > Estado volátil: o que falta fazer e o que acompanhar. Muda a cada sessão; decisões ficam no `memoria.md`.
 > Ao resolver um item, apague-o daqui e registre o resultado onde ele pertence
-> (decisão → `memoria.md`; procedimento → `operacao.md`). Revisado em 2026-12-18.
+> (decisão → `memoria.md`; procedimento → `operacao.md`). Revisado em 2026-12-18 (última mudança: descrições do feed).
 
 ## Pendências
 - **Spotify for Creators** (Nélio): cadastrar `https://palestranteneliocastro.com.br/podcast/feed.xml` (nunca a
   URL de origem do muse.ai, P-01) e acompanhar a aprovação. Ele ajusta o podcast depois; não mexer no espelho
   do feed sem pedido dele.
+- **Descrição do episódio de 17/12** (Nélio decide): ainda cita "Lia e Alex"; só a frase do programa foi trocada
+  (D-007). Perguntar se troca também.
+- **Apple Podcasts** (Nélio): o espelho já traz pt-BR e as categorias que a Apple exige; falta ele cadastrar o feed.
 - **Feed definitivo do podcast** (Nélio): o atual é o do muse.ai. Quando houver outro, trocar `PODCAST_FEED_URL`
   e `PODCAST_SOURCE_FEED` na Vercel e fazer redeploy.
 - **Caixa contato@palestranteneliocastro.com.br** (Nélio): não confirmado se existe. Confirmar ou trocar o
