@@ -71,3 +71,32 @@ test("C-10: categorias antigas saem e ficam só Technology e Business", () => {
   assert.ok(!/News|Arts|<\/itunes:category>/.test(out));
   assert.equal(items(fixFeed(velho, EMAIL)), items(velho));
 });
+
+const DESC_PADRAO = "Resumo diário do que saiu de mais importante nas newsletters de inteligência artificial, com a curadoria de Nélio Castro. Inovação, tecnologia, IA no ambiente corporativo e transformação digital. Siga @neliocastro no Instagram: https://www.instagram.com/neliocastro";
+const COM_PLACEHOLDER = `<rss version="2.0"><channel><title>T</title>
+<description>Todo dia, Alex e Lia, assistentes do Nélio Castro, resumem o que saiu de mais importante nas newsletters de inteligência artificial. Siga @neliocastro no Instagram.\n\nAI Generated</description>
+<item><title>A</title><description>AI Generated</description><itunes:summary>AI Generated</itunes:summary></item>
+<item><title>B</title><description>Texto real do episódio.\n\nAI Generated</description></item>
+<item><title>C</title><description><![CDATA[AI Generated]]></description></item>
+<item><title>D</title><description>Sem marcador nenhum.</description></item>
+</channel></rss>`;
+
+test("C-11: descrição só com 'AI Generated' vira o texto padrão (description e itunes:summary)", () => {
+  const out = fixFeed(COM_PLACEHOLDER, EMAIL);
+  assert.ok(out.includes("<description>" + DESC_PADRAO + "</description>"));
+  assert.ok(out.includes("<itunes:summary>" + DESC_PADRAO + "</itunes:summary>"));
+  assert.ok(out.includes("<description><![CDATA[" + DESC_PADRAO + "]]></description>"));
+});
+
+test("C-12: 'AI Generated' no fim de texto real é removido e o resto fica", () => {
+  const out = fixFeed(COM_PLACEHOLDER, EMAIL);
+  assert.ok(out.includes("<description>Texto real do episódio.</description>"));
+  assert.ok(out.includes("<description>Sem marcador nenhum.</description>"));
+  assert.ok(!out.includes("AI Generated"));
+});
+
+test("C-13: descrição do programa troca a frase de Alex e Lia", () => {
+  const out = head(fixFeed(COM_PLACEHOLDER, EMAIL));
+  assert.ok(!out.includes("Alex e Lia"));
+  assert.ok(out.includes("<description>Todo dia, um resumo do que saiu de mais importante nas newsletters de inteligência artificial, com a curadoria de Nélio Castro. Siga @neliocastro no Instagram.</description>"));
+});

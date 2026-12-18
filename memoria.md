@@ -30,8 +30,8 @@ Histórico vivo de decisões e aprendizados. Só o que ajuda a continuidade: sem
 - **D-006 (2026-12-18)** Seção do podcast "Resumo de IA" (diário, seg a sex de manhã) lê o feed RSS no
   servidor (`/api/podcast`) e mostra o último episódio com player e os anteriores em lista.
 - **D-007 (2026-12-18)** Espelho do feed em `/podcast/feed.xml` (`api/podcast-feed.js`): busca a origem a cada
-  acesso, injeta `itunes:author` e `itunes:owner` no canal, aponta o `atom:link self` para a URL pública e não
-  toca nos episódios. Também força `<language>pt-BR</language>` e as categorias Technology e Business (exigência da Apple, pedido do Nélio em 2026-12-18). E-mail do dono vem da variável `PODCAST_OWNER_EMAIL`, fora do repositório.
+  acesso, injeta `itunes:author` e `itunes:owner` no canal, aponta o `atom:link self` para a URL pública e
+  só altera as descrições (ver abaixo). Também força `<language>pt-BR</language>` e as categorias Technology e Business (exigência da Apple, pedido do Nélio em 2026-12-18). Descrições com o marcador "AI Generated" são limpas: só o marcador vira o texto padrão do programa; no fim de texto real, é removido; a frase "Alex e Lia" da descrição do programa é trocada (2026-12-18). Os demais textos dos episódios não mudam. E-mail do dono vem da variável `PODCAST_OWNER_EMAIL`, fora do repositório.
 - **D-010 (2026-12-18)** Textos aprovados pelo Nélio. Cargo: "Especialista em Dados & IA e Gerente de Produtos
   Digitais" (na Rede Bahia). Quatro temas, nesta ordem: IA na Prática para Gestores (ESPM), Assistentes
   Virtuais na Prática, Gestão de Redes Sociais com IA, O Presente & Futuro da IA (nesta ordem das palavras;

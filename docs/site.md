@@ -23,12 +23,15 @@ Mudou o comportamento? Atualize o cenário e o teste no mesmo commit. Rodar: `no
 | # | QUANDO | ENTÃO | Teste |
 |---|---|---|---|
 | C-01 | o espelho recebe um feed com ou sem autor/dono no canal | o canal sai com um único `itunes:author` e `itunes:owner` (com e-mail) | `tests/podcast-feed.test.js::C-01` |
-| C-02 | o espelho corrige o feed | os `<item>` saem idênticos à origem | `tests/podcast-feed.test.js::C-02` |
+| C-02 | o espelho corrige o feed | os `<item>` saem idênticos à origem, exceto descrições com "AI Generated" (C-11, C-12) | `tests/podcast-feed.test.js::C-02` |
 | C-03 | o feed tem ou não `atom:link rel="self"` | o self aponta para palestranteneliocastro.com.br/podcast/feed.xml | `tests/podcast-feed.test.js::C-03` |
 | C-04 | a tag `<rss>` não declara `xmlns:itunes` | o namespace é adicionado, sem duplicar quando já existe | `tests/podcast-feed.test.js::C-04` |
 | C-05 | `PODCAST_OWNER_EMAIL` não está configurada | `itunes:owner` sai só com o nome | `tests/podcast-feed.test.js::C-05` |
 | C-09 | o canal tem outro `<language>` ou nenhum | sai um único `<language>pt-BR</language>` | `tests/podcast-feed.test.js::C-09` |
 | C-10 | o canal tem `itunes:category` (inclusive aninhada) | saem as antigas e ficam só Technology e Business; episódios intactos | `tests/podcast-feed.test.js::C-10` |
+| C-11 | `<description>` ou `<itunes:summary>` é só "AI Generated" | vira o texto padrão do programa (texto puro ou CDATA) | `tests/podcast-feed.test.js::C-11` |
+| C-12 | "AI Generated" aparece no fim de uma descrição com texto real | o marcador sai e o resto fica | `tests/podcast-feed.test.js::C-12` |
+| C-13 | a descrição do programa cita "Alex e Lia" | a frase é trocada por "um resumo ... com a curadoria de Nélio Castro" | `tests/podcast-feed.test.js::C-13` |
 | C-06 | a origem do feed falha | `/podcast/feed.xml` responde 502 com texto simples | **sem teste** |
 | C-07 | `/api/podcast` falha | a seção mostra "Novos episódios toda manhã" e o link do feed | **sem teste** |
 | C-08 | alguém abre a página | o número de WhatsApp não aparece escrito, só no link do botão | **sem teste** |

@@ -2,7 +2,7 @@
 // Espelho do feed RSS do podcast "Resumo de IA por Nélio Castro".
 // Busca o feed original a cada acesso (com cache curto), injeta autor e
 // e-mail do dono, idioma pt-BR e categorias no cabeçalho do canal e devolve o XML corrigido. Os
-// episódios (<item>) não são alterados. Sem parser: só substituição de
+// episódios (<item>) só mudam nas descrições com "AI Generated". Sem parser: só substituição de
 // texto no trecho antes do primeiro <item>.
 //
 // O e-mail do dono vem da variável de ambiente PODCAST_OWNER_EMAIL,
@@ -32,6 +32,37 @@ function ownerBlock(email) {
 // Metadados que a Apple exige no canal: idioma pt-BR e duas categorias.
 const LANGUAGE = "<language>pt-BR</language>";
 const CATEGORIES = '<itunes:category text="Technology"/><itunes:category text="Business"/>';
+
+// Descrições vindas da origem com o marcador "AI Generated".
+const DEFAULT_DESC =
+  "Resumo diário do que saiu de mais importante nas newsletters de inteligência artificial, com a curadoria de Nélio Castro. " +
+  "Inovação, tecnologia, IA no ambiente corporativo e transformação digital. " +
+  "Siga @neliocastro no Instagram: https://www.instagram.com/neliocastro";
+const SHOW_DESC_OLD = /Todo dia, Alex e Lia, assistentes do Nélio Castro, resumem o que saiu de mais importante nas newsletters de inteligência artificial\./g;
+const SHOW_DESC_NEW =
+  "Todo dia, um resumo do que saiu de mais importante nas newsletters de inteligência artificial, com a curadoria de Nélio Castro.";
+
+// Aplica as regras a um <description> ou <itunes:summary> (texto puro ou CDATA).
+function cleanDescription(inner) {
+  const cdata = inner.match(/^(\s*<!\[CDATA\[)([\s\S]*?)(\]\]>\s*)$/);
+  const pre = cdata ? cdata[1] : "";
+  const post = cdata ? cdata[3] : "";
+  let text = cdata ? cdata[2] : inner;
+  if (/^\s*AI Generated\s*$/.test(text)) {
+    text = DEFAULT_DESC; // só o placeholder: vira o texto padrão
+  } else {
+    text = text.replace(/\s*AI Generated\s*$/, ""); // placeholder no fim: remove
+    text = text.replace(SHOW_DESC_OLD, SHOW_DESC_NEW);
+  }
+  return pre + text + post;
+}
+
+function cleanDescriptions(xml) {
+  return xml.replace(
+    /(<(description|itunes:summary)\b[^>]*(?<!\/)>)([\s\S]*?)(<\/\2>)/gi,
+    (_, open, _name, inner, close) => open + cleanDescription(inner) + close
+  );
+}
 
 function fixFeed(xml, email) {
   // Separa o cabeçalho (até o primeiro <item>) dos episódios.
@@ -84,7 +115,7 @@ function fixFeed(xml, email) {
   // 4. Insere idioma, autor, dono e categorias logo após a abertura de <channel>.
   head = head.replace(/<channel\b[^>]*>/i, (tag) => tag + LANGUAGE + ownerBlock(email) + CATEGORIES + selfLink);
 
-  return head + items;
+  return cleanDescriptions(head) + cleanDescriptions(items);
 }
 
 module.exports = async function handler(req, res) {
