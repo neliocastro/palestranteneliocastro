@@ -7,8 +7,6 @@
 ## Pendências
 - **Domínio palestranteneliocastro.com.br**: ainda não ligado ao projeto na Vercel. Falta: adicionar em
   Settings › Domains e criar os registros DNS no registro.br (Nélio confirma no registro.br).
-- **E-mail no espelho do feed**: `PODCAST_OWNER_EMAIL` criada na Vercel em 2026-12-18. Falta: conferir
-  `itunes:email` no feed depois do redeploy.
 - **Spotify for Creators**: submeter `https://palestranteneliocastro.com.br/podcast/feed.xml` depois do domínio
   no ar (Nélio faz).
 - **Feed definitivo do podcast**: o atual é o do muse.ai. Quando houver outro, trocar `PODCAST_FEED_URL` e

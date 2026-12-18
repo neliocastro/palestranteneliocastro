@@ -8,7 +8,8 @@
 
 ## Variáveis de ambiente
 1. Vercel › projeto › Settings › Environment Variables › Add.
-2. Marcar Production e Preview.
+2. Marcar Production e Preview. Variável marcada como Sensitive pode ficar só em Production: aí o preview
+   não a enxerga e o teste dela só é possível em produção.
 3. **Redeploy** (Deployments › ⋯ › Redeploy): a variável só vale em deploy novo.
 
 ## Domínio
@@ -24,3 +25,4 @@ Vercel › Deployments › deploy anterior de Production › Instant Rollback. D
 | Data | Commit | Endereço | Observação |
 |---|---|---|---|
 | 2026-12-18 | `3c9d95b` | palestranteneliocastro.vercel.app | V1, ainda sem domínio próprio |
+| 2026-12-18 | `552e9a9` | palestranteneliocastro.vercel.app | espelho do feed + docs; `itunes:email` conferido em produção |
