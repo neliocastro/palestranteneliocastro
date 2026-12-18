@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://palestranteneliocastro.com.br/sitemap.xml
