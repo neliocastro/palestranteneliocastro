@@ -2,7 +2,7 @@
 
 > Estado volátil: o que falta fazer e o que acompanhar. Muda a cada sessão; decisões ficam no `memoria.md`.
 > Ao resolver um item, apague-o daqui e registre o resultado onde ele pertence
-> (decisão → `memoria.md`; procedimento → `operacao.md`). Revisado em 2026-12-19 (última mudança: ícones de redes visíveis no cabeçalho do celular).
+> (decisão → `memoria.md`; procedimento → `operacao.md`). Revisado em 2026-12-19 (última mudança: ícones de redes no cabeçalho do celular, em produção).
 
 ## Pendências
 - **Campanha WIDGET** (Nélio): `/guias/widget` no ar desde 2026-12-19 (Web Analytics ativo). Passar a mandar
