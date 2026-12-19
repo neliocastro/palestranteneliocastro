@@ -5,10 +5,10 @@
 > (decisão → `memoria.md`; procedimento → `operacao.md`). Revisado em 2026-12-19 (última mudança: página de campanha /guias/widget).
 
 ## Pendências
-- **Página /guias/widget** (Nélio): ativar o Web Analytics (Vercel › projeto › Analytics › Enable), conferir o preview
-  da branch no celular (copiar prompt, vídeo, botões do Spotify, da Apple e do YouTube) e aprovar o merge em `main`. Depois do
-  deploy, conferir `/guias/widget`, a home e `/podcast/feed.xml` no domínio e passar a mandar o link novo a quem
-  comentar WIDGET. Medições da campanha em 20/12 e 22/12. Quando o podcast entrar no YouTube Podcasts, trocar o destino e o rótulo do botão do YouTube (`docs/campanhas.md`). Próxima página da fila: `/guias/mentor`, quando o Nélio decidir.
+- **Campanha WIDGET** (Nélio): `/guias/widget` no ar desde 2026-12-19 (Web Analytics ativo). Passar a mandar
+  o link novo a quem comentar WIDGET e testar no celular o "Copiar prompt". Medições em 20/12 e 22/12. Quando o
+  podcast entrar no YouTube Podcasts, trocar o destino e o rótulo do botão do YouTube (`docs/campanhas.md`).
+  Próxima página da fila: `/guias/mentor`, quando o Nélio decidir.
 - **Spotify for Creators** (Nélio): cadastrar `https://palestranteneliocastro.com.br/podcast/feed.xml` (nunca a
   URL de origem do muse.ai, P-01) e acompanhar a aprovação. Ele ajusta o podcast depois; não mexer no espelho
   do feed sem pedido dele.
