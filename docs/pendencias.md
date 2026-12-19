@@ -2,9 +2,13 @@
 
 > Estado volátil: o que falta fazer e o que acompanhar. Muda a cada sessão; decisões ficam no `memoria.md`.
 > Ao resolver um item, apague-o daqui e registre o resultado onde ele pertence
-> (decisão → `memoria.md`; procedimento → `operacao.md`). Revisado em 2026-12-18 (última mudança: descrições do feed).
+> (decisão → `memoria.md`; procedimento → `operacao.md`). Revisado em 2026-12-19 (última mudança: página de campanha /widget).
 
 ## Pendências
+- **Página /widget** (Nélio): ativar o Web Analytics (Vercel › projeto › Analytics › Enable), conferir o preview
+  da branch no celular (copiar prompt, vídeo, botões do Spotify e da Apple) e aprovar o merge em `main`. Depois do
+  deploy, conferir `/widget`, a home e `/podcast/feed.xml` no domínio e passar a mandar o link novo a quem
+  comentar WIDGET. Medições da campanha em 20/12 e 22/12.
 - **Spotify for Creators** (Nélio): cadastrar `https://palestranteneliocastro.com.br/podcast/feed.xml` (nunca a
   URL de origem do muse.ai, P-01) e acompanhar a aprovação. Ele ajusta o podcast depois; não mexer no espelho
   do feed sem pedido dele.

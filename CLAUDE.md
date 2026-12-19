@@ -1,7 +1,7 @@
 # CLAUDE.md — palestranteneliocastro.com.br
 
 Site pessoal de Nélio Castro, palestrante e consultor em IA: página única estática (HTML, CSS, JS, sem build)
-com duas funções serverless, publicada na Vercel a partir do GitHub. Dono: Nélio. Fuso: America/Bahia (UTC-3).
+com duas funções serverless e páginas de campanha em pastas próprias (ex. `/widget`, D-012), publicada na Vercel a partir do GitHub. Dono: Nélio. Fuso: America/Bahia (UTC-3).
 Responda em português do Brasil.
 
 > ⚠️ Site público com o nome, a imagem e os contatos do Nélio. Tudo que vai para `main` entra em produção
