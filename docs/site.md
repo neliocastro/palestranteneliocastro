@@ -9,7 +9,9 @@ podcast (creme) › galeria (escuro) › redes (creme) › FAQ (creme) › conta
 - **Hero**: título com marca-texto, texto de apoio ("...como usar dados e IA no dia a dia e no ambiente de
   trabalho"), botões "Contratar palestra" (vai para o contato) e "Ver temas", e destaques (30+ anos, Rede Bahia
   com o cargo, ESPM).
-- **Sobre**: texto e etiquetas com o cargo "Especialista em Dados & IA e Gerente de Produtos Digitais" (D-010).
+- **Sobre**: retrato do Nélio em ilustração duotone (estilo 1 do NEXORA, creme e verde-lima sobre #0C1110),
+  em `img/nelio-castro-retrato-ilustracao.webp`, 4:5, sem filtro de CSS (D-013). Texto e etiquetas com o cargo
+  "Especialista em Dados & IA e Gerente de Produtos Digitais" (D-010).
 - **Temas**: quatro cursos e palestras numerados 01 a 04 (D-010). O título aparece em maiúsculas por CSS.
 - **Podcast**: capa, player do episódio mais recente e lista dos anteriores, vindos de `/api/podcast`.
   O botão "Assinar o feed (RSS)" aponta para `/podcast/feed.xml`.

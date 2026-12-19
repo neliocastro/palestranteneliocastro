@@ -49,6 +49,11 @@ Histórico vivo de decisões e aprendizados. Só o que ajuda a continuidade: sem
   acessos é o script do Vercel Web Analytics dentro da própria página; a home não carrega analytics, para não
   contar em dobro. Pedido do Nélio em 2026-12-19 (a primeira versão em `/widget` nunca foi a produção).
 
+- **D-013 (2026-12-19)** A foto da seção Sobre é o retrato do Nélio em ilustração duotone, feito por ele no
+  muse.ai no estilo 1 do NEXORA (creme e verde-lima sobre #0C1110), recortado em 4:5. A imagem fica sem o filtro
+  preto e branco do CSS. Troca de imagem sempre com nome de arquivo novo, porque `/img/*` tem cache longo.
+  Escolha do Nélio em 2026-12-19, entre a ilustração dele e versões geradas por filtro.
+
 ### Domínio
 - **D-011 (2026-12-18)** Domínio palestranteneliocastro.com.br: o endereço sem www é o principal; o www
   redireciona (308) para ele. DNS fica nos servidores do Registro.br, em modo avançado, com A `@` → 216.198.79.1
