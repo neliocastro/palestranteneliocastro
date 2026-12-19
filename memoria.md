@@ -29,8 +29,13 @@ Histórico vivo de decisões e aprendizados. Só o que ajuda a continuidade: sem
   creme, sem setas, numa faixa antes do FAQ e no rodapé. Instagram @neliocastro; LinkedIn /in/neliocastro. No cabeçalho
   ficam também dois ícones (Instagram e LinkedIn) ao lado de "Contratar palestra", visíveis no celular (pedido
   do Nélio em 2026-12-19).
-- **D-006 (2026-12-18)** Seção do podcast "Resumo de IA" (diário, seg a sex de manhã) lê o feed RSS no
-  servidor (`/api/podcast`) e mostra o último episódio com player e os anteriores em lista.
+- **D-014 (2026-12-19)** Seção Podcast da home (substitui D-006): título "Resumo de IA por Nélio Castro", logo
+  v7 das plataformas (`img/resumo-de-ia-v7.webp`, sem redesenho), botões "Seguir no Spotify", "Seguir no Apple
+  Podcasts" e "Seguir no YouTube" (canal; não escrever "YouTube Podcasts" enquanto o podcast não estiver lá),
+  player do Spotify embutido e os 5 episódios mais recentes lidos no navegador de `/podcast/feed.xml`
+  (mesma origem, já com as descrições limpas do D-007), ordenados por data. Feed fora do ar: a lista some e
+  ficam botões e player. Os mesmos três links no rodapé. `/api/podcast` e `PODCAST_FEED_URL` saíram. Detalhes em
+  `docs/decisoes/D-014-secao-podcast.md`. Pedido do Nélio em 2026-12-19.
 - **D-007 (2026-12-18)** Espelho do feed em `/podcast/feed.xml` (`api/podcast-feed.js`): busca a origem a cada
   acesso, injeta `itunes:author` e `itunes:owner` no canal, aponta o `atom:link self` para a URL pública e
   só altera as descrições (ver abaixo). Também força `<language>pt-BR</language>` e as categorias Technology e Business (exigência da Apple, pedido do Nélio em 2026-12-18). Descrições com o marcador "AI Generated" são limpas: só o marcador vira o texto padrão do programa; no fim de texto real, é removido; a frase "Alex e Lia" da descrição do programa é trocada e o termo "newsletter" sai das descrições (2026-12-18). Os demais textos dos episódios não mudam. E-mail do dono vem da variável `PODCAST_OWNER_EMAIL`, fora do repositório.

@@ -24,3 +24,83 @@ test("C-19: cabeçalho tem ícones de Instagram e LinkedIn ao lado de Contratar 
   const celular = css.match(/@media \(max-width: 440px\) \{[\s\S]*?\n\}/)[0];
   assert.ok(!/icon-link[^}]*display:\s*none/.test(celular));
 });
+
+// ---- Seção Podcast (D-014) ----
+const { pickEpisodes, shorten } = require("../main.js");
+const secao = html.match(/<section id="podcast"[\s\S]*?<\/section>/)[0];
+const SPOTIFY = "https://open.spotify.com/show/5sxLMiF1CgZj4JcHJIzVu1";
+const APPLE = "https://podcasts.apple.com/us/podcast/resumo-de-ia-por-nélio-castro/id6848936711";
+const YOUTUBE = "https://www.youtube.com/@palestranteneliocastro";
+
+test("C-20: seção Podcast tem título, texto, logo v7 e os três botões em ordem, em nova aba", () => {
+  assert.ok(secao.includes("<mark>Resumo de IA</mark>") && secao.includes("por Nélio Castro"));
+  assert.ok(secao.includes("Os destaques do mundo da IA, de segunda a sexta, com a curadoria de Nélio Castro. Direto ao ponto, sem complicar."));
+  assert.ok(secao.includes('src="/img/resumo-de-ia-v7.webp"'));
+  assert.ok(fs.existsSync(path.join(raiz, "img", "resumo-de-ia-v7.webp")));
+  const botoes = [...secao.matchAll(/<a class="btn[^"]*" href="([^"]+)" target="_blank" rel="noopener"[^>]*>[\s\S]*?<\/svg> ([^<]+)<\/a>/g)]
+    .map((m) => [m[1], m[2].trim()]);
+  assert.deepEqual(botoes, [
+    [SPOTIFY, "Seguir no Spotify"],
+    [APPLE, "Seguir no Apple Podcasts"],
+    [YOUTUBE, "Seguir no YouTube"],
+  ]);
+  assert.ok(!html.includes("YouTube Podcasts"));
+});
+
+test("C-21: player do Spotify embutido com largura fluida", () => {
+  assert.match(secao, /<iframe[^>]*src="https:\/\/open\.spotify\.com\/embed\/show\/5sxLMiF1CgZj4JcHJIzVu1\?utm_source=generator"[^>]*width="100%"[^>]*height="352"/);
+  assert.match(secao, /<iframe[^>]*title="[^"]+"/);
+  assert.match(css, /\.spotify-embed iframe \{[^}]*width: 100%;[^}]*max-width: 100%/);
+  assert.match(css, /\.podcast \{[^}]*minmax\(0,/);
+});
+
+test("C-22: lista de episódios sem episódio escrito à mão, escondida até o feed carregar", () => {
+  assert.match(secao, /<div class="ep-card" id="podcast-episodes" hidden>/);
+  assert.match(secao, /<ol class="ep-list" id="ep-list"><\/ol>/);
+  const js = fs.readFileSync(path.join(raiz, "main.js"), "utf8");
+  assert.ok(js.includes('fetch("/podcast/feed.xml")'));
+});
+
+test("C-23: mostra os 5 episódios mais recentes, do novo para o antigo, com descrição curta", () => {
+  const dia = (d) => `${d} Dec 2026 10:00:00 +0000`;
+  const itens = [10, 11, 14, 15, 16, 17, 18].map((d) => ({
+    title: "Resumo de IA - " + d + " de dezembro",
+    date: dia(d),
+    description: "<p>Texto " + "longo ".repeat(60) + "</p>",
+    audio: "https://muse.ai/ep-" + d + ".mp3",
+  }));
+  const eps = pickEpisodes(itens);
+  assert.equal(eps.length, 5);
+  assert.deepEqual(eps.map((e) => e.title.match(/\d+/)[0]), ["18", "17", "16", "15", "14"]);
+  assert.equal(eps[0].url, "https://muse.ai/ep-18.mp3");
+  assert.ok(eps[0].description.length <= 161 && eps[0].description.endsWith("…"));
+  assert.ok(!eps[0].description.includes("<p>"));
+  // Link do episódio, quando existir, vale mais que o áudio; item sem link https fica fora.
+  const outros = pickEpisodes([
+    { title: "A", date: dia(1), link: "https://exemplo.com/a", audio: "https://x/a.mp3" },
+    { title: "B", date: dia(2), audio: "javascript:alert(1)" },
+  ]);
+  assert.deepEqual(outros.map((e) => e.url), ["https://exemplo.com/a"]);
+  assert.equal(shorten("curto", 160), "curto");
+  // Título repetido no começo da descrição sai.
+  const [rep] = pickEpisodes([{ title: "Resumo de IA - 18 de dezembro", date: dia(18), description: "Resumo de IA - 18 de dezembro Neste episódio, a Huawei.", audio: "https://x/18.mp3" }]);
+  assert.equal(rep.description, "Neste episódio, a Huawei.");
+});
+
+test("C-24: feed vazio ou com falha não quebra (lista vazia)", () => {
+  assert.deepEqual(pickEpisodes([]), []);
+  assert.deepEqual(pickEpisodes(undefined), []);
+});
+
+test("C-25: menu leva ao Podcast e o rodapé tem Spotify, Apple Podcasts e YouTube", () => {
+  assert.ok(html.includes('<li><a href="#podcast">Podcast</a></li>'));
+  const rodape = html.match(/<footer[\s\S]*?<\/footer>/)[0];
+  for (const url of [SPOTIFY, APPLE, YOUTUBE]) {
+    assert.ok(rodape.includes(`href="${url}" target="_blank" rel="noopener"`), url);
+  }
+});
+
+test("C-26: textos da seção e do rodapé sem travessão", () => {
+  const rodape = html.match(/<footer[\s\S]*?<\/footer>/)[0];
+  assert.ok(!/[—–]/.test(secao + rodape));
+});

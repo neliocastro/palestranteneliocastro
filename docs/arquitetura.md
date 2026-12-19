@@ -5,7 +5,8 @@
   para compartilhamento). Sem build e sem dependências npm.
 - Páginas de campanha (D-012): uma pasta por palavra com um `index.html` autocontido (fontes e estilos
   embutidos). Ficam em `guias/`: hoje `guias/widget/index.html` → `/guias/widget`. Cada uma carrega `/_vercel/insights/script.js`.
-- Fontes: Google Fonts (Anton, Inter Tight), carregadas no `<head>`.
+- Fontes: Google Fonts (Anton, Inter Tight e JetBrains Mono nas datas do podcast e no rodapé), carregadas no `<head>`.
+- `main.js`: lista dos 5 episódios mais recentes, lida no navegador de `/podcast/feed.xml` (D-014).
 - Funções serverless da Vercel (Node, CommonJS, `fetch` nativo) em `api/`.
 - `vercel.json`: cabeçalhos de segurança, cache longo em `/img/*` e rewrite `/podcast/feed.xml` → `/api/podcast-feed`.
 - `.vercelignore`: não publica `tests/`, `docs/` nem os `.md`.
@@ -13,14 +14,12 @@
 ## Funções
 | Rota | Arquivo | O que faz | Cache |
 |---|---|---|---|
-| `/api/podcast` | `api/podcast.js` | lê o feed RSS e devolve JSON com até 6 episódios para o player | 30 min na borda |
 | `/podcast/feed.xml` | `api/podcast-feed.js` | espelho do feed com autor, dono, idioma pt-BR e categorias injetados (D-007) | 5 min |
 
 ## Variáveis de ambiente (Vercel › Settings › Environment Variables)
 | Nome | Obrigatória | Uso |
 |---|---|---|
 | `PODCAST_OWNER_EMAIL` | sim | e-mail do dono no `itunes:owner` do espelho |
-| `PODCAST_FEED_URL` | não | feed lido pelo player (`/api/podcast`); padrão: muse.ai |
 | `PODCAST_SOURCE_FEED` | não | feed de origem do espelho; padrão: muse.ai |
 
 ## Serviços externos
@@ -30,8 +29,9 @@
 - **Instagram** e **LinkedIn**: só links de saída.
 - **GitHub**: `neliocastro/palestranteneliocastro`, conectado à Vercel.
 - **Registro.br**: registro do domínio e DNS (modo avançado). Registros no `docs/operacao.md`.
-- **YouTube** (`youtube-nocookie.com`): vídeo embutido em `/guias/widget`, com link de reserva; botão "Seguir no YouTube" aponta para o canal @palestranteneliocastro.
-- **Spotify** e **Apple Podcasts**: botões "Seguir" do podcast em `/guias/widget`.
+- **YouTube** (`youtube-nocookie.com`): vídeo embutido em `/guias/widget`, com link de reserva; botão "Seguir no YouTube" (home, rodapé e `/guias/widget`) aponta para o canal @palestranteneliocastro.
+- **Spotify** e **Apple Podcasts**: botões "Seguir" do podcast na home e em `/guias/widget`. Na home há também o
+  player embutido do Spotify (`open.spotify.com/embed/show/5sxLMiF1CgZj4JcHJIzVu1`).
 - **Vercel Web Analytics**: contagem de acessos das páginas de campanha (filtro `requestPath eq '/guias/<palavra>'`). Precisa estar ativado no painel
   (projeto › Analytics › Enable); sem isso a página abre, só não conta.
 - **Vercel**: hospedagem e certificado HTTPS automático do domínio.
