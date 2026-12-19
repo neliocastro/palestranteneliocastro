@@ -3,6 +3,9 @@
 Ordem das seções e tema de fundo (NEXORA, alternando): hero (escuro) › sobre (creme) › temas (escuro) ›
 podcast (creme) › galeria (escuro) › redes (creme) › FAQ (creme) › contato (escuro) › rodapé (creme).
 
+- **Cabeçalho** (fixo no topo): nome, menu e, à direita, ícones do Instagram e do LinkedIn (abrem em nova aba)
+  ao lado do botão "Contratar palestra". No celular o menu some e os ícones ficam, menores (34 px até 440 px,
+  32 px até 370 px); só somem abaixo de 330 px, onde não cabem.
 - **Hero**: título com marca-texto, texto de apoio ("...como usar dados e IA no dia a dia e no ambiente de
   trabalho"), botões "Contratar palestra" (vai para o contato) e "Ver temas", e destaques (30+ anos, Rede Bahia
   com o cargo, ESPM).
@@ -43,6 +46,7 @@ Mudou o comportamento? Atualize o cenário e o teste no mesmo commit. Rodar: `no
 | C-16 | a página `/guias/widget` mostra o podcast e o vídeo | os links do Spotify, da Apple, do canal do YouTube e do vídeo são os oficiais e o canonical é `/guias/widget` | `tests/widget.test.js::C-16` |
 | C-17 | a página `/guias/widget` carrega | o script do Web Analytics aparece uma vez, a home não tem analytics e não há número de WhatsApp | `tests/widget.test.js::C-17` |
 | C-18 | o `vercel.json` muda | `cleanUrls` e o rewrite `/podcast/feed.xml` continuam lá | `tests/widget.test.js::C-18` |
+| C-19 | alguém abre a página no computador ou no celular | o cabeçalho mostra os ícones do Instagram e do LinkedIn antes de "Contratar palestra", com nova aba e aria-label | `tests/home.test.js::C-19` |
 | C-06 | a origem do feed falha | `/podcast/feed.xml` responde 502 com texto simples | **sem teste** |
 | C-07 | `/api/podcast` falha | a seção mostra "Novos episódios toda manhã" e o link do feed | **sem teste** |
 | C-08 | alguém abre a página | o número de WhatsApp não aparece escrito, só no link do botão | **sem teste** |
