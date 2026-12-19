@@ -1,7 +1,7 @@
 # CLAUDE.md — palestranteneliocastro.com.br
 
 Site pessoal de Nélio Castro, palestrante e consultor em IA: página única estática (HTML, CSS, JS, sem build)
-com duas funções serverless, publicada na Vercel a partir do GitHub. Dono: Nélio. Fuso: America/Bahia (UTC-3).
+com duas funções serverless e páginas de campanha em pastas próprias em `guias/` (ex. `/guias/widget`, D-012), publicada na Vercel a partir do GitHub. Dono: Nélio. Fuso: America/Bahia (UTC-3).
 Responda em português do Brasil.
 
 > ⚠️ Site público com o nome, a imagem e os contatos do Nélio. Tudo que vai para `main` entra em produção
@@ -17,6 +17,7 @@ Responda em português do Brasil.
 | `docs/decisoes/` | ADR de decisão nova com trade-off (`TEMPLATE.md`) |
 | `docs/arquitetura.md` | arquivos, funções, variáveis de ambiente, serviços externos e limites |
 | `docs/site.md` | o que cada seção faz e os cenários QUANDO/ENTÃO com o teste de cada um |
+| `docs/campanhas.md` | padrão das páginas de campanha comentário-palavra (`/guias/<palavra>`) |
 | `docs/operacao.md` | runbooks: deploy, variáveis, domínio, rollback; o que está em produção |
 | `.agent-work/<tarefa>.md` | journal local de tarefa em andamento; ler ao retomar |
 

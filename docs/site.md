@@ -15,6 +15,12 @@ podcast (creme) › galeria (escuro) › redes (creme) › FAQ (creme) › conta
 - Responsivo: menu some abaixo de 1080 px; colunas viram uma abaixo de 900 px; botões ocupam a largura
   toda abaixo de 600 px.
 
+## Páginas de campanha (D-012)
+- **`/guias/widget`**: roteiro "widget no iOS com Claude" (6 passos, 5 prompts copiáveis, vídeo do YouTube com link
+  "Abrir no YouTube", fechamento com Instagram e LinkedIn, bloco do podcast com "Seguir no Spotify", "Seguir no
+  Apple Podcasts" e "Seguir no YouTube"). Arquivo `guias/widget/index.html`, entregue pronto pelo Nélio: não redesenhar.
+- Próxima palavra: criar `guias/<palavra>/index.html` no padrão de `docs/campanhas.md` e acrescentar os cenários aqui.
+
 ## Cenários (spec do comportamento)
 
 Cada cenário cita o teste que o prova (`arquivo::teste`). **Sem teste** = só descrito.
@@ -33,6 +39,10 @@ Mudou o comportamento? Atualize o cenário e o teste no mesmo commit. Rodar: `no
 | C-12 | "AI Generated" aparece no fim de uma descrição com texto real | o marcador sai e o resto fica | `tests/podcast-feed.test.js::C-12` |
 | C-13 | a descrição do programa cita "Alex e Lia" | a frase é trocada por "um resumo do que saiu de mais importante em inteligência artificial, com a curadoria de Nélio Castro" | `tests/podcast-feed.test.js::C-13` |
 | C-14 | uma descrição cita "newsletter(s)" | "resumem as newsletters de IA de" e "nas newsletters de inteligência artificial" são reescritas e o termo some | `tests/podcast-feed.test.js::C-14` |
+| C-15 | alguém abre `/guias/widget` | aparece a página de campanha "Você descreve. O Claude cria o widget no iOS." com botões "Copiar prompt" | `tests/widget.test.js::C-15` |
+| C-16 | a página `/guias/widget` mostra o podcast e o vídeo | os links do Spotify, da Apple, do canal do YouTube e do vídeo são os oficiais e o canonical é `/guias/widget` | `tests/widget.test.js::C-16` |
+| C-17 | a página `/guias/widget` carrega | o script do Web Analytics aparece uma vez, a home não tem analytics e não há número de WhatsApp | `tests/widget.test.js::C-17` |
+| C-18 | o `vercel.json` muda | `cleanUrls` e o rewrite `/podcast/feed.xml` continuam lá | `tests/widget.test.js::C-18` |
 | C-06 | a origem do feed falha | `/podcast/feed.xml` responde 502 com texto simples | **sem teste** |
 | C-07 | `/api/podcast` falha | a seção mostra "Novos episódios toda manhã" e o link do feed | **sem teste** |
 | C-08 | alguém abre a página | o número de WhatsApp não aparece escrito, só no link do botão | **sem teste** |
