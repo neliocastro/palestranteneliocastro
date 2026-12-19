@@ -26,7 +26,9 @@ Histórico vivo de decisões e aprendizados. Só o que ajuda a continuidade: sem
 - **D-004 (2026-12-18)** Contato só por botão "Fale comigo no WhatsApp" com mensagem pronta, mais o e-mail
   de contato em linha pequena. Sem formulário e sem o número escrito na página.
 - **D-005 (2026-12-18)** Redes: só botões "Siga no Instagram" (lime) e "Siga no LinkedIn" (preto) sobre fundo
-  creme, sem setas, numa faixa antes do FAQ e no rodapé. Instagram @neliocastro; LinkedIn /in/neliocastro.
+  creme, sem setas, numa faixa antes do FAQ e no rodapé. Instagram @neliocastro; LinkedIn /in/neliocastro. No cabeçalho
+  ficam também dois ícones (Instagram e LinkedIn) ao lado de "Contratar palestra", visíveis no celular (pedido
+  do Nélio em 2026-12-19).
 - **D-006 (2026-12-18)** Seção do podcast "Resumo de IA" (diário, seg a sex de manhã) lê o feed RSS no
   servidor (`/api/podcast`) e mostra o último episódio com player e os anteriores em lista.
 - **D-007 (2026-12-18)** Espelho do feed em `/podcast/feed.xml` (`api/podcast-feed.js`): busca a origem a cada
