@@ -4,7 +4,7 @@
 - Página única estática: `index.html`, `styles.css`, `main.js`, imagens em `img/` (WebP; `og-nelio-castro.jpg`
   para compartilhamento). Sem build e sem dependências npm.
 - Páginas de campanha (D-012): uma pasta por palavra com um `index.html` autocontido (fontes e estilos
-  embutidos). Hoje: `widget/index.html` → `/widget`. Cada uma carrega `/_vercel/insights/script.js`.
+  embutidos). Ficam em `guias/`: hoje `guias/widget/index.html` → `/guias/widget`. Cada uma carrega `/_vercel/insights/script.js`.
 - Fontes: Google Fonts (Anton, Inter Tight), carregadas no `<head>`.
 - Funções serverless da Vercel (Node, CommonJS, `fetch` nativo) em `api/`.
 - `vercel.json`: cabeçalhos de segurança, cache longo em `/img/*` e rewrite `/podcast/feed.xml` → `/api/podcast-feed`.
@@ -30,8 +30,8 @@
 - **Instagram** e **LinkedIn**: só links de saída.
 - **GitHub**: `neliocastro/palestranteneliocastro`, conectado à Vercel.
 - **Registro.br**: registro do domínio e DNS (modo avançado). Registros no `docs/operacao.md`.
-- **YouTube** (`youtube-nocookie.com`): vídeo embutido na página `/widget`, com link de reserva.
-- **Spotify** e **Apple Podcasts**: botões "Seguir" do podcast na página `/widget`.
-- **Vercel Web Analytics**: contagem de acessos das páginas de campanha. Precisa estar ativado no painel
+- **YouTube** (`youtube-nocookie.com`): vídeo embutido em `/guias/widget`, com link de reserva; botão "Seguir no YouTube" aponta para o canal @palestranteneliocastro.
+- **Spotify** e **Apple Podcasts**: botões "Seguir" do podcast em `/guias/widget`.
+- **Vercel Web Analytics**: contagem de acessos das páginas de campanha (filtro `requestPath eq '/guias/<palavra>'`). Precisa estar ativado no painel
   (projeto › Analytics › Enable); sem isso a página abre, só não conta.
 - **Vercel**: hospedagem e certificado HTTPS automático do domínio.

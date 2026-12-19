@@ -41,10 +41,11 @@ Histórico vivo de decisões e aprendizados. Só o que ajuda a continuidade: sem
   blog removida até haver forma prática de publicar artigos.
 
 - **D-012 (2026-12-19)** Páginas de campanha comentário-palavra do Instagram (WIDGET, MENTOR e as próximas)
-  ficam no domínio, uma pasta por palavra (`/widget/index.html` responde em `/widget` pelo `cleanUrls`). Cada
+  ficam no domínio, dentro de `guias/`, uma subpasta por palavra (`guias/widget/index.html` responde em
+  `/guias/widget` pelo `cleanUrls`), para não poluir a raiz. Padrão completo em `docs/campanhas.md`. Cada
   página é um HTML autocontido que o Nélio entrega pronto: não redesenhar nem mudar o conteúdo. A contagem de
   acessos é o script do Vercel Web Analytics dentro da própria página; a home não carrega analytics, para não
-  contar em dobro. Pedido do Nélio em 2026-12-19.
+  contar em dobro. Pedido do Nélio em 2026-12-19 (a primeira versão em `/widget` nunca foi a produção).
 
 ### Domínio
 - **D-011 (2026-12-18)** Domínio palestranteneliocastro.com.br: o endereço sem www é o principal; o www
