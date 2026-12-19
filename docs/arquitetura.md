@@ -6,7 +6,7 @@
 - Páginas de campanha (D-012): uma pasta por palavra com um `index.html` autocontido (fontes e estilos
   embutidos). Ficam em `guias/`: hoje `guias/widget/index.html` → `/guias/widget`. Cada uma carrega `/_vercel/insights/script.js`.
 - Fontes: Google Fonts (Anton, Inter Tight e JetBrains Mono nas datas do podcast e no rodapé), carregadas no `<head>`.
-- `main.js`: lista dos 5 episódios mais recentes, lida no navegador de `/podcast/feed.xml` (D-014).
+- `main.js`: lista dos 2 episódios mais recentes, lida no navegador de `/podcast/feed.xml` (D-014).
 - Funções serverless da Vercel (Node, CommonJS, `fetch` nativo) em `api/`.
 - `vercel.json`: cabeçalhos de segurança, cache longo em `/img/*` e rewrite `/podcast/feed.xml` → `/api/podcast-feed`.
 - `.vercelignore`: não publica `tests/`, `docs/` nem os `.md`.

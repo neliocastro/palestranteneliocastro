@@ -6,7 +6,7 @@
 
 ## Pendências
 - **Seção Podcast nova** (Nélio): conferir o preview da branch `claude/project-thread-lslbd9` (botões, player do
-  Spotify, 5 episódios) e aprovar o merge; depois registrar o commit em produção em `docs/operacao.md`.
+  Spotify, 2 episódios) e aprovar o merge; depois registrar o commit em produção em `docs/operacao.md`.
   `PODCAST_FEED_URL` deixou de ser usada: se existir na Vercel, pode ser apagada.
 - **Retrato ilustrado no Sobre** (Nélio): conferir o preview da branch `claude/project-thread-rx5byn` e aprovar o
   merge; depois registrar o commit em produção em `docs/operacao.md`.

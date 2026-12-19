@@ -1,8 +1,8 @@
-// Podcast Resumo de IA: os 5 episódios mais recentes, lidos do espelho do feed (/podcast/feed.xml).
+// Podcast Resumo de IA: os 2 episódios mais recentes, lidos do espelho do feed (/podcast/feed.xml).
 // Episódio novo no feed aparece sozinho. Se o feed falhar, a lista fica escondida e a seção segue
 // com os botões e o player do Spotify, sem mensagem de erro para o visitante.
 (function (root) {
-  var MAX = 5;
+  var MAX = 2; // pedido do Nélio em 2026-12-19
   var DESC_MAX = 160;
 
   function clean(str) {

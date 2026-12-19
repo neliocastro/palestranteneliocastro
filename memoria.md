@@ -32,7 +32,7 @@ Histórico vivo de decisões e aprendizados. Só o que ajuda a continuidade: sem
 - **D-014 (2026-12-19)** Seção Podcast da home (substitui D-006): título "Resumo de IA por Nélio Castro", logo
   atual do site (`img/resumo-de-ia.webp`, sem redesenho; o Nélio confirmou em 2026-12-19 que é essa), botões "Seguir no Spotify", "Seguir no Apple
   Podcasts" e "Seguir no YouTube" (canal; não escrever "YouTube Podcasts" enquanto o podcast não estiver lá),
-  player do Spotify embutido e os 5 episódios mais recentes lidos no navegador de `/podcast/feed.xml`
+  player do Spotify embutido e os 2 episódios mais recentes lidos (eram 5; o Nélio pediu 2 no mesmo dia) no navegador de `/podcast/feed.xml`
   (mesma origem, já com as descrições limpas do D-007), ordenados por data. Feed fora do ar: a lista some e
   ficam botões e player. Os mesmos três links no rodapé. `/api/podcast` e `PODCAST_FEED_URL` saíram. Detalhes em
   `docs/decisoes/D-014-secao-podcast.md`. Pedido do Nélio em 2026-12-19.

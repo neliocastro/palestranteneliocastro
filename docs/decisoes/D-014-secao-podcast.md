@@ -4,7 +4,7 @@
 
 ## Contexto
 O podcast "Resumo de IA por Nélio Castro" foi publicado no Spotify e no Apple Podcasts. O Nélio pediu uma seção
-com os botões de seguir, o player do Spotify e os 5 episódios mais recentes lidos de `/podcast/feed.xml`, sem
+com os botões de seguir, o player do Spotify e os episódios mais recentes lidos de `/podcast/feed.xml`, sem
 episódio escrito no código e sem erro na tela se o feed falhar.
 
 ## Alternativas
@@ -14,7 +14,7 @@ episódio escrito no código e sem erro na tela se o feed falhar.
 | B Manter `/api/podcast` lendo o espelho pela URL pública | JSON pronto, cache de 30 min | função chamando o próprio domínio; preview leria produção; `PODCAST_FEED_URL` podia apontar para a origem sem limpeza |
 
 ## Decisão
-`main.js` busca `/podcast/feed.xml`, ordena por `pubDate` (a origem vem em ordem crescente), mostra 5 episódios
+`main.js` busca `/podcast/feed.xml`, ordena por `pubDate` (a origem vem em ordem crescente), mostra os 2 episódios mais recentes (o pedido inicial era 5; o Nélio reduziu para 2 em 2026-12-19)
 com data, título, descrição curta e link para ouvir (link do episódio ou, sem ele, o áudio). O cartão nasce com
 `hidden` e só aparece com episódios. A logo continua `img/resumo-de-ia.webp`. `api/podcast.js` foi removido. Rollback: reverter o commit.
 

@@ -61,7 +61,7 @@ test("C-22: lista de episódios sem episódio escrito à mão, escondida até o 
   assert.ok(js.includes('fetch("/podcast/feed.xml")'));
 });
 
-test("C-23: mostra os 5 episódios mais recentes, do novo para o antigo, com descrição curta", () => {
+test("C-23: mostra os 2 episódios mais recentes, do novo para o antigo, com descrição curta", () => {
   const dia = (d) => `${d} Dec 2026 10:00:00 +0000`;
   const itens = [10, 11, 14, 15, 16, 17, 18].map((d) => ({
     title: "Resumo de IA - " + d + " de dezembro",
@@ -70,8 +70,8 @@ test("C-23: mostra os 5 episódios mais recentes, do novo para o antigo, com des
     audio: "https://muse.ai/ep-" + d + ".mp3",
   }));
   const eps = pickEpisodes(itens);
-  assert.equal(eps.length, 5);
-  assert.deepEqual(eps.map((e) => e.title.match(/\d+/)[0]), ["18", "17", "16", "15", "14"]);
+  assert.equal(eps.length, 2);
+  assert.deepEqual(eps.map((e) => e.title.match(/\d+/)[0]), ["18", "17"]);
   assert.equal(eps[0].url, "https://muse.ai/ep-18.mp3");
   assert.ok(eps[0].description.length <= 161 && eps[0].description.endsWith("…"));
   assert.ok(!eps[0].description.includes("<p>"));

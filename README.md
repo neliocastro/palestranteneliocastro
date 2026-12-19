@@ -16,7 +16,7 @@ Documentação do projeto: [`CLAUDE.md`](CLAUDE.md) (índice), [`memoria.md`](me
 |---|---|
 | `index.html` | Todo o conteúdo do site |
 | `styles.css` | Tokens do NEXORA e estilos |
-| `main.js` | Lista dos 5 episódios mais recentes, lida de `/podcast/feed.xml` |
+| `main.js` | Lista dos 2 episódios mais recentes, lida de `/podcast/feed.xml` |
 | `api/podcast-feed.js` | Espelho corrigido do feed em `/podcast/feed.xml` |
 | `img/` | Fotos (WebP) e imagem de compartilhamento (`og-nelio-castro.jpg`) |
 | `vercel.json` | Cabeçalhos de segurança e cache |
@@ -33,7 +33,7 @@ Para trocar, procure e substitua no `index.html`:
 ## Podcast Resumo de IA
 
 A seção do podcast tem os botões Spotify, Apple Podcasts e YouTube, o player
-embutido do Spotify e os 5 episódios mais recentes, lidos no navegador do
+embutido do Spotify e os 2 episódios mais recentes, lidos no navegador do
 espelho `/podcast/feed.xml`. Episódio novo no feed aparece sozinho (o espelho
 fica até 5 minutos em cache). Para trocar o feed de origem, mude
 `PODCAST_SOURCE_FEED` na Vercel e faça um redeploy.

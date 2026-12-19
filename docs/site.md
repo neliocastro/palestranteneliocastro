@@ -15,7 +15,7 @@ podcast (creme) › galeria (escuro) › redes (creme) › FAQ (creme) › conta
 - **Temas**: quatro cursos e palestras numerados 01 a 04 (D-010). O título aparece em maiúsculas por CSS.
 - **Podcast** (D-014): logo do podcast (`img/resumo-de-ia.webp`, a mesma de antes), título "Resumo de IA por Nélio Castro", texto curto,
   botões "Seguir no Spotify", "Seguir no Apple Podcasts" e "Seguir no YouTube" (nova aba), player do Spotify
-  (largura fluida, 352 px de altura) e cartão com os 5 episódios mais recentes de `/podcast/feed.xml` (data, título,
+  (largura fluida, 352 px de altura) e cartão com os 2 episódios mais recentes de `/podcast/feed.xml` (data, título,
   descrição de até 160 caracteres e "Ouvir episódio", que abre o áudio do episódio). O cartão nasce escondido e só
   aparece se o feed carregar. Menu "Podcast" leva a `#podcast`.
 - **Rodapé**: botões do Instagram e do LinkedIn e a linha "Podcast Resumo de IA" com Spotify, Apple Podcasts e YouTube.
@@ -56,7 +56,7 @@ Mudou o comportamento? Atualize o cenário e o teste no mesmo commit. Rodar: `no
 | C-20 | alguém abre a seção Podcast | título, texto, logo e os botões Spotify, Apple Podcasts e YouTube, nessa ordem, em nova aba; nada de "YouTube Podcasts" | `tests/home.test.js::C-20` |
 | C-21 | a seção carrega no celular ou no computador | o player do Spotify ocupa 100% da largura da coluna, sem rolagem horizontal | `tests/home.test.js::C-21` |
 | C-22 | a página é publicada | não há episódio escrito no HTML; a lista nasce escondida e é preenchida de `/podcast/feed.xml` | `tests/home.test.js::C-22` |
-| C-23 | o feed traz episódios em qualquer ordem | aparecem os 5 mais recentes, do novo para o antigo, com descrição curta e link https | `tests/home.test.js::C-23` |
+| C-23 | o feed traz episódios em qualquer ordem | aparecem os 2 mais recentes, do novo para o antigo, com descrição curta e link https | `tests/home.test.js::C-23` |
 | C-24 | o feed vem vazio | a lista fica vazia e escondida | `tests/home.test.js::C-24` |
 | C-25 | alguém usa o menu ou o rodapé | "Podcast" leva à seção; o rodapé tem Spotify, Apple Podcasts e YouTube | `tests/home.test.js::C-25` |
 | C-26 | textos da seção e do rodapé | sem travessão | `tests/home.test.js::C-26` |
