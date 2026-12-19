@@ -16,7 +16,7 @@ episódio escrito no código e sem erro na tela se o feed falhar.
 ## Decisão
 `main.js` busca `/podcast/feed.xml`, ordena por `pubDate` (a origem vem em ordem crescente), mostra 5 episódios
 com data, título, descrição curta e link para ouvir (link do episódio ou, sem ele, o áudio). O cartão nasce com
-`hidden` e só aparece com episódios. `api/podcast.js` foi removido. Rollback: reverter o commit.
+`hidden` e só aparece com episódios. A logo continua `img/resumo-de-ia.webp`. `api/podcast.js` foi removido. Rollback: reverter o commit.
 
 ## Consequências
 - A variável `PODCAST_FEED_URL` deixou de ser usada.

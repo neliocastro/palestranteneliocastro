@@ -13,7 +13,7 @@ podcast (creme) › galeria (escuro) › redes (creme) › FAQ (creme) › conta
   em `img/nelio-castro-retrato-ilustracao.webp`, 4:5, sem filtro de CSS (D-013). Texto e etiquetas com o cargo
   "Especialista em Dados & IA e Gerente de Produtos Digitais" (D-010).
 - **Temas**: quatro cursos e palestras numerados 01 a 04 (D-010). O título aparece em maiúsculas por CSS.
-- **Podcast** (D-014): logo v7 (`img/resumo-de-ia-v7.webp`), título "Resumo de IA por Nélio Castro", texto curto,
+- **Podcast** (D-014): logo do podcast (`img/resumo-de-ia.webp`, a mesma de antes), título "Resumo de IA por Nélio Castro", texto curto,
   botões "Seguir no Spotify", "Seguir no Apple Podcasts" e "Seguir no YouTube" (nova aba), player do Spotify
   (largura fluida, 352 px de altura) e cartão com os 5 episódios mais recentes de `/podcast/feed.xml` (data, título,
   descrição de até 160 caracteres e "Ouvir episódio", que abre o áudio do episódio). O cartão nasce escondido e só
@@ -53,7 +53,7 @@ Mudou o comportamento? Atualize o cenário e o teste no mesmo commit. Rodar: `no
 | C-17 | a página `/guias/widget` carrega | o script do Web Analytics aparece uma vez, a home não tem analytics e não há número de WhatsApp | `tests/widget.test.js::C-17` |
 | C-18 | o `vercel.json` muda | `cleanUrls` e o rewrite `/podcast/feed.xml` continuam lá | `tests/widget.test.js::C-18` |
 | C-19 | alguém abre a página no computador ou no celular | o cabeçalho mostra os ícones do Instagram e do LinkedIn antes de "Contratar palestra", com nova aba e aria-label | `tests/home.test.js::C-19` |
-| C-20 | alguém abre a seção Podcast | título, texto, logo v7 e os botões Spotify, Apple Podcasts e YouTube, nessa ordem, em nova aba; nada de "YouTube Podcasts" | `tests/home.test.js::C-20` |
+| C-20 | alguém abre a seção Podcast | título, texto, logo e os botões Spotify, Apple Podcasts e YouTube, nessa ordem, em nova aba; nada de "YouTube Podcasts" | `tests/home.test.js::C-20` |
 | C-21 | a seção carrega no celular ou no computador | o player do Spotify ocupa 100% da largura da coluna, sem rolagem horizontal | `tests/home.test.js::C-21` |
 | C-22 | a página é publicada | não há episódio escrito no HTML; a lista nasce escondida e é preenchida de `/podcast/feed.xml` | `tests/home.test.js::C-22` |
 | C-23 | o feed traz episódios em qualquer ordem | aparecem os 5 mais recentes, do novo para o antigo, com descrição curta e link https | `tests/home.test.js::C-23` |

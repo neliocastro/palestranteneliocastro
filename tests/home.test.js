@@ -32,11 +32,11 @@ const SPOTIFY = "https://open.spotify.com/show/5sxLMiF1CgZj4JcHJIzVu1";
 const APPLE = "https://podcasts.apple.com/us/podcast/resumo-de-ia-por-nélio-castro/id6848936711";
 const YOUTUBE = "https://www.youtube.com/@palestranteneliocastro";
 
-test("C-20: seção Podcast tem título, texto, logo v7 e os três botões em ordem, em nova aba", () => {
+test("C-20: seção Podcast tem título, texto, logo e os três botões em ordem, em nova aba", () => {
   assert.ok(secao.includes("<mark>Resumo de IA</mark>") && secao.includes("por Nélio Castro"));
   assert.ok(secao.includes("Os destaques do mundo da IA, de segunda a sexta, com a curadoria de Nélio Castro. Direto ao ponto, sem complicar."));
-  assert.ok(secao.includes('src="/img/resumo-de-ia-v7.webp"'));
-  assert.ok(fs.existsSync(path.join(raiz, "img", "resumo-de-ia-v7.webp")));
+  assert.ok(secao.includes('src="/img/resumo-de-ia.webp"'));
+  assert.ok(fs.existsSync(path.join(raiz, "img", "resumo-de-ia.webp")));
   const botoes = [...secao.matchAll(/<a class="btn[^"]*" href="([^"]+)" target="_blank" rel="noopener"[^>]*>[\s\S]*?<\/svg> ([^<]+)<\/a>/g)]
     .map((m) => [m[1], m[2].trim()]);
   assert.deepEqual(botoes, [

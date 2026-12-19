@@ -30,7 +30,7 @@ Histórico vivo de decisões e aprendizados. Só o que ajuda a continuidade: sem
   ficam também dois ícones (Instagram e LinkedIn) ao lado de "Contratar palestra", visíveis no celular (pedido
   do Nélio em 2026-12-19).
 - **D-014 (2026-12-19)** Seção Podcast da home (substitui D-006): título "Resumo de IA por Nélio Castro", logo
-  v7 das plataformas (`img/resumo-de-ia-v7.webp`, sem redesenho), botões "Seguir no Spotify", "Seguir no Apple
+  atual do site (`img/resumo-de-ia.webp`, sem redesenho; o Nélio confirmou em 2026-12-19 que é essa), botões "Seguir no Spotify", "Seguir no Apple
   Podcasts" e "Seguir no YouTube" (canal; não escrever "YouTube Podcasts" enquanto o podcast não estiver lá),
   player do Spotify embutido e os 5 episódios mais recentes lidos no navegador de `/podcast/feed.xml`
   (mesma origem, já com as descrições limpas do D-007), ordenados por data. Feed fora do ar: a lista some e
