@@ -16,7 +16,7 @@ episódio escrito no código e sem erro na tela se o feed falhar.
 ## Decisão
 `main.js` busca `/podcast/feed.xml`, ordena por `pubDate` (a origem vem em ordem crescente), mostra os 2 episódios mais recentes (o pedido inicial era 5; o Nélio reduziu para 2 em 2026-12-19)
 com data, título, descrição curta e link para ouvir (link do episódio ou, sem ele, o áudio). O cartão nasce com
-`hidden` e só aparece com episódios. A logo continua `img/resumo-de-ia.webp`. `api/podcast.js` foi removido. Rollback: reverter o commit.
+`hidden` e só aparece com episódios. A logo é a capa das plataformas, em `img/resumo-de-ia-v7.webp` (arquivo novo por causa do cache de `/img`; a capa antiga saiu). `api/podcast.js` foi removido. Rollback: reverter o commit.
 
 ## Consequências
 - A variável `PODCAST_FEED_URL` deixou de ser usada.

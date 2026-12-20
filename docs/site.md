@@ -13,7 +13,7 @@ podcast (creme) › galeria (escuro) › redes (creme) › FAQ (creme) › conta
   em `img/nelio-castro-retrato-ilustracao.webp`, 4:5, sem filtro de CSS (D-013). Texto e etiquetas com o cargo
   "Especialista em Dados & IA e Gerente de Produtos Digitais" (D-010).
 - **Temas**: quatro cursos e palestras numerados 01 a 04 (D-010). O título aparece em maiúsculas por CSS.
-- **Podcast** (D-014): logo do podcast (`img/resumo-de-ia.webp`, a mesma de antes), título "Resumo de IA por Nélio Castro", texto curto,
+- **Podcast** (D-014): logo do podcast igual à capa do Spotify e da Apple (`img/resumo-de-ia-v7.webp`), título "Resumo de IA por Nélio Castro", texto curto,
   botões "Seguir no Spotify", "Seguir no Apple Podcasts" e "Seguir no YouTube" (nova aba), player do Spotify
   (largura fluida, 352 px de altura) e cartão com os 2 episódios mais recentes de `/podcast/feed.xml` (data, título,
   descrição de até 160 caracteres e "Ouvir episódio", que abre o áudio do episódio). O cartão nasce escondido e só
