@@ -15,8 +15,9 @@ test("C-15: /guias/widget tem o título da campanha e os botões de copiar promp
 test("C-16: links do podcast na página de campanha são os oficiais", () => {
   assert.ok(html.includes('href="https://open.spotify.com/show/5sxLMiF1CgZj4JcHJIzVu1"'));
   assert.ok(html.includes('href="https://podcasts.apple.com/us/podcast/resumo-de-ia-por-nélio-castro/id6848936711"'));
-  assert.ok(html.includes('href="https://www.youtube.com/@palestranteneliocastro"'));
-  assert.ok(html.includes("Seguir no YouTube"));
+  assert.ok(html.includes('href="https://www.youtube.com/playlist?list=PLCTRTXWdTjjI"'));
+  assert.ok(html.includes("<span>Seguir no YouTube Podcasts</span>"));
+  assert.ok(!html.includes("youtube.com/@palestranteneliocastro"));
   assert.ok(html.includes("https://www.youtube.com/watch?v=Vyf_xvsn4Os"));
   assert.ok(html.includes('rel="canonical" href="https://palestranteneliocastro.com.br/guias/widget"'));
 });

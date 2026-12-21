@@ -27,7 +27,7 @@ podcast (creme) › galeria (escuro) › redes (creme) › FAQ (creme) › conta
 ## Páginas de campanha (D-012)
 - **`/guias/widget`**: roteiro "widget no iOS com Claude" (6 passos, 5 prompts copiáveis, vídeo do YouTube com link
   "Abrir no YouTube", fechamento com Instagram e LinkedIn, bloco do podcast com "Seguir no Spotify", "Seguir no
-  Apple Podcasts" e "Seguir no YouTube"). Arquivo `guias/widget/index.html`, entregue pronto pelo Nélio: não redesenhar.
+  Apple Podcasts" e "Seguir no YouTube Podcasts"). Arquivo `guias/widget/index.html`, entregue pronto pelo Nélio: não redesenhar.
 - Próxima palavra: criar `guias/<palavra>/index.html` no padrão de `docs/campanhas.md` e acrescentar os cenários aqui.
 
 ## Cenários (spec do comportamento)
