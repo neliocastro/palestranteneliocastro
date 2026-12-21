@@ -30,7 +30,7 @@ const { pickEpisodes, shorten } = require("../main.js");
 const secao = html.match(/<section id="podcast"[\s\S]*?<\/section>/)[0];
 const SPOTIFY = "https://open.spotify.com/show/5sxLMiF1CgZj4JcHJIzVu1";
 const APPLE = "https://podcasts.apple.com/us/podcast/resumo-de-ia-por-nélio-castro/id6848936711";
-const YOUTUBE = "https://www.youtube.com/@palestranteneliocastro";
+const YOUTUBE = "https://www.youtube.com/playlist?list=PLCTRTXWdTjjI";
 
 test("C-20: seção Podcast tem título, texto, logo e os três botões em ordem, em nova aba", () => {
   assert.ok(secao.includes("<mark>Resumo de IA</mark>") && secao.includes("por Nélio Castro"));
@@ -42,9 +42,8 @@ test("C-20: seção Podcast tem título, texto, logo e os três botões em ordem
   assert.deepEqual(botoes, [
     [SPOTIFY, "Seguir no Spotify"],
     [APPLE, "Seguir no Apple Podcasts"],
-    [YOUTUBE, "Seguir no YouTube"],
+    [YOUTUBE, "Seguir no YouTube Podcasts"],
   ]);
-  assert.ok(!html.includes("YouTube Podcasts"));
 });
 
 test("C-21: player do Spotify embutido com largura fluida", () => {

@@ -20,8 +20,8 @@ com data, título, descrição curta e link para ouvir (link do episódio ou, se
 
 ## Consequências
 - A variável `PODCAST_FEED_URL` deixou de ser usada.
-- Quando o podcast entrar no YouTube Podcasts, trocar o destino e o rótulo do botão do YouTube na home, no
-  rodapé e em `/guias/widget`.
+- 2026-12-21: o podcast entrou no YouTube Podcasts e o botão da home e do rodapé virou "Seguir no YouTube
+  Podcasts", com a playlist, como em `/guias/widget`.
 
 ## Referências
 `index.html` (seção `#podcast` e rodapé), `main.js`, `styles.css`, `tests/home.test.js` (C-20 a C-26), D-007, D-012.

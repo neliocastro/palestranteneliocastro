@@ -32,7 +32,7 @@ Para trocar, procure e substitua no `index.html`:
 
 ## Podcast Resumo de IA
 
-A seção do podcast tem os botões Spotify, Apple Podcasts e YouTube, o player
+A seção do podcast tem os botões Spotify, Apple Podcasts e YouTube Podcasts, o player
 embutido do Spotify e os 2 episódios mais recentes, lidos no navegador do
 espelho `/podcast/feed.xml`. Episódio novo no feed aparece sozinho (o espelho
 fica até 5 minutos em cache). Para trocar o feed de origem, mude
