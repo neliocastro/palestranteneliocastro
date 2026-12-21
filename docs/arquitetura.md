@@ -30,7 +30,7 @@
 - **Instagram** e **LinkedIn**: só links de saída.
 - **GitHub**: `neliocastro/palestranteneliocastro`, conectado à Vercel.
 - **Registro.br**: registro do domínio e DNS (modo avançado). Registros no `docs/operacao.md`.
-- **YouTube** (`youtube-nocookie.com`): vídeo embutido em `/guias/widget`, com link de reserva; botão "Seguir no YouTube" aponta para o canal @palestranteneliocastro.
+- **YouTube** (`youtube-nocookie.com`): vídeo embutido em `/guias/widget`, com link de reserva; botão "Seguir no YouTube Podcasts" aponta para a playlist do podcast (https://www.youtube.com/playlist?list=PLCTRTXWdTjjI).
 - **Spotify** e **Apple Podcasts**: botões "Seguir" do podcast em `/guias/widget`.
 - **Vercel Web Analytics**: contagem de acessos das páginas de campanha (filtro `requestPath eq '/guias/<palavra>'`). Precisa estar ativado no painel
   (projeto › Analytics › Enable); sem isso a página abre, só não conta.

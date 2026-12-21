@@ -2,14 +2,13 @@
 
 > Estado volátil: o que falta fazer e o que acompanhar. Muda a cada sessão; decisões ficam no `memoria.md`.
 > Ao resolver um item, apague-o daqui e registre o resultado onde ele pertence
-> (decisão → `memoria.md`; procedimento → `operacao.md`). Revisado em 2026-12-19 (última mudança: retrato ilustrado na seção Sobre, D-013, em preview).
+> (decisão → `memoria.md`; procedimento → `operacao.md`). Revisado em 2026-12-21 (última mudança: botão "Seguir no YouTube Podcasts" em /guias/widget).
 
 ## Pendências
 - **Retrato ilustrado no Sobre** (Nélio): conferir o preview da branch `claude/project-thread-rx5byn` e aprovar o
   merge; depois registrar o commit em produção em `docs/operacao.md`.
 - **Campanha WIDGET** (Nélio): `/guias/widget` no ar desde 2026-12-19 (Web Analytics ativo). Passar a mandar
-  o link novo a quem comentar WIDGET e testar no celular o "Copiar prompt". Medições em 20/12 e 22/12. Quando o
-  podcast entrar no YouTube Podcasts, trocar o destino e o rótulo do botão do YouTube (`docs/campanhas.md`).
+  o link novo a quem comentar WIDGET e testar no celular o "Copiar prompt". Medições em 20/12 e 22/12.
   Próxima página da fila: `/guias/mentor`, quando o Nélio decidir.
 - **Spotify for Creators** (Nélio): cadastrar `https://palestranteneliocastro.com.br/podcast/feed.xml` (nunca a
   URL de origem do muse.ai, P-01) e acompanhar a aprovação. Ele ajusta o podcast depois; não mexer no espelho
