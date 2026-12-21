@@ -40,16 +40,15 @@ Mesma anatomia da página WIDGET, que é a referência:
 6. Fechamento escuro: tese da marca, botões Instagram e LinkedIn lado a
    lado com ícones, bloco do podcast Resumo de IA com os botões
    "Seguir no Spotify", "Seguir no Apple Podcasts" e "Seguir no
-   YouTube" lado a lado, grandes e legíveis no celular (área de toque
+   YouTube Podcasts" lado a lado, grandes e legíveis no celular (área de toque
    de 56px, empilhando no celular), sempre com estes links exatos:
    - Spotify: https://open.spotify.com/show/5sxLMiF1CgZj4JcHJIzVu1
      (ID de 22 caracteres, terminando em JIzVu1, conferir caractere a
      caractere a cada página nova)
    - Apple Podcasts: https://podcasts.apple.com/us/podcast/resumo-de-ia-por-nélio-castro/id6848936711
-   - YouTube: https://www.youtube.com/@palestranteneliocastro
-     (canal, enquanto o podcast não é submetido ao YouTube Podcasts;
-     quando a submissão sair, o destino muda para a página do podcast
-     e o rótulo para "Seguir no YouTube Podcasts")
+   - YouTube Podcasts: https://www.youtube.com/playlist?list=PLCTRTXWdTjjI
+     (rótulo "Seguir no YouTube Podcasts"; até 2026-12-21 o botão era "Seguir no
+     YouTube" e apontava para o canal @palestranteneliocastro)
 7. Rodapé simples com nome e Instagram.
 
 Regras de texto e design: tom direto do Nélio, sem travessões, sem
