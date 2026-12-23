@@ -2,15 +2,11 @@
 
 > Estado volátil: o que falta fazer e o que acompanhar. Muda a cada sessão; decisões ficam no `memoria.md`.
 > Ao resolver um item, apague-o daqui e registre o resultado onde ele pertence
-> (decisão → `memoria.md`; procedimento → `operacao.md`). Revisado em 2026-12-21 (últimas mudanças: botão "Seguir no YouTube Podcasts" em /guias/widget; nova seção Podcast da home, D-014, em preview).
+> (decisão → `memoria.md`; procedimento → `operacao.md`). Revisado em 2026-12-23 (últimas mudanças: botão "Seguir no YouTube Podcasts" em /guias/widget; seção Podcast da home, D-014, em produção desde 2026-12-23).
 
 ## Pendências
-- **Seção Podcast nova** (Nélio): conferir o preview da branch `claude/project-thread-lslbd9` (botões, player do
-  Spotify, 2 episódios) e aprovar o merge; depois registrar o commit em produção em `docs/operacao.md`.
-  `PODCAST_FEED_URL` deixou de ser usada: se existir na Vercel, pode ser apagada.
-  O botão do YouTube da home e do rodapé já é "Seguir no YouTube Podcasts", com a playlist (escolha dele em 2026-12-21).
-  Em 2026-12-22: botão do Spotify sem destaque (contorno), logos oficiais nos três botões e "Contratar palestra"
-  do cabeçalho sem seta.
+- **Variável antiga** (Nélio): `PODCAST_FEED_URL` deixou de ser usada com a seção Podcast nova (no ar desde 2026-12-23); se
+  existir na Vercel, pode ser apagada.
 - **Aviso de certificado no domínio** (Nélio): em 2026-12-21 o Kaspersky do computador dele mostrou "certificado
   não confiável" em palestranteneliocastro.com.br (o endereço vercel.app abriu normal). Conferir no celular, fora
   da rede do Kaspersky, e em Vercel › Settings › Domains se o certificado está válido.
