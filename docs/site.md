@@ -4,7 +4,7 @@ Ordem das seções e tema de fundo (NEXORA, alternando): hero (escuro) › sobre
 podcast (creme) › galeria (escuro) › redes (creme) › FAQ (creme) › contato (escuro) › rodapé (creme).
 
 - **Cabeçalho** (fixo no topo): nome, menu e, à direita, ícones do Instagram e do LinkedIn (abrem em nova aba)
-  ao lado do botão "Contratar palestra". No celular o menu some e os ícones ficam, menores (34 px até 440 px,
+  ao lado do botão "Contratar palestra", que fica sem seta (pedido do Nélio em 2026-12-22). No celular o menu some e os ícones ficam, menores (34 px até 440 px,
   32 px até 370 px); só somem abaixo de 330 px, onde não cabem.
 - **Hero**: título com marca-texto, texto de apoio ("...como usar dados e IA no dia a dia e no ambiente de
   trabalho"), botões "Contratar palestra" (vai para o contato) e "Ver temas", e destaques (30+ anos, Rede Bahia
