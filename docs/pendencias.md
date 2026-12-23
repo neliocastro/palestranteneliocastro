@@ -8,8 +8,6 @@
 - **Aviso de certificado no domínio** (Nélio): em 2026-12-21 o Kaspersky do computador dele mostrou "certificado
   não confiável" em palestranteneliocastro.com.br (o endereço vercel.app abriu normal). Conferir no celular, fora
   da rede do Kaspersky, e em Vercel › Settings › Domains se o certificado está válido.
-- **Retrato ilustrado no Sobre** (Nélio): conferir o preview da branch `claude/project-thread-rx5byn` e aprovar o
-  merge; depois registrar o commit em produção em `docs/operacao.md`.
 - **Campanha WIDGET** (Nélio): `/guias/widget` no ar desde 2026-12-19 (Web Analytics ativo). Passar a mandar
   o link novo a quem comentar WIDGET e testar no celular o "Copiar prompt". Medições em 20/12 e 22/12.
   Próxima página da fila: `/guias/mentor`, quando o Nélio decidir.
