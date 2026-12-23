@@ -19,7 +19,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:wght@400;500;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles.css">
 
   <script type="application/ld+json">
@@ -63,7 +63,7 @@
       <a class="icon-link" href="https://www.linkedin.com/in/neliocastro/" target="_blank" rel="noopener" aria-label="LinkedIn de Nélio Castro">
         <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3v-11zm6.5 0h3.8v1.5h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1v5.45h-4v-4.83c0-1.15-.02-2.63-1.6-2.63-1.6 0-1.85 1.25-1.85 2.55v4.91h-4v-11z"/></svg>
       </a>
-      <a href="#contato" class="btn btn-lime btn-sm">Contratar palestra <span class="arrow" aria-hidden="true">→</span></a>
+      <a href="#contato" class="btn btn-lime btn-sm">Contratar palestra</a>
     </div>
   </header>
 
@@ -159,27 +159,31 @@
       </div>
     </section>
 
-    <!-- PODCAST (creme) -->
-    <section id="podcast" class="section" data-theme="light">
+    <!-- PODCAST (creme): botões, player do Spotify e episódios lidos de /podcast/feed.xml (main.js) -->
+    <section id="podcast" class="section" data-theme="light" aria-labelledby="podcast-title">
       <div class="wrap podcast">
         <div class="podcast-intro">
-          <img class="podcast-cover" src="/img/resumo-de-ia.webp" width="800" height="800" loading="lazy" alt="Capa do podcast Resumo de IA, por Nélio Castro">
-          <div>
-            <span class="tag">Podcast diário</span>
-            <h2 class="headline headline-sm">
-              <span class="line">Resumo</span>
-              <span class="line"><mark>de IA.</mark></span>
-            </h2>
-            <p class="body-text">De segunda a sexta, pela manhã, tudo de importante que rodou no mundo da IA, em poucos minutos e sem jargão.</p>
-            <a class="btn btn-outline" id="podcast-feed" href="/podcast/feed.xml" target="_blank" rel="noopener">Assinar o feed (RSS)</a>
+          <img class="podcast-cover" src="/img/resumo-de-ia-v7.webp" width="800" height="800" loading="lazy" alt="Logo do podcast Resumo de IA por Nélio Castro">
+          <span class="eyebrow">Podcast</span>
+          <h2 class="headline headline-sm" id="podcast-title">
+            <span class="line"><mark>Resumo de IA</mark></span>
+            <span class="line">por Nélio Castro</span>
+          </h2>
+          <p class="body-text">Os destaques do mundo da IA, de segunda a sexta, com a curadoria de Nélio Castro. Direto ao ponto, sem complicar.</p>
+          <div class="podcast-follow">
+            <a class="btn btn-outline" href="https://open.spotify.com/show/5sxLMiF1CgZj4JcHJIzVu1" target="_blank" rel="noopener" aria-label="Seguir no Spotify o podcast Resumo de IA (abre em nova aba)"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg> Seguir no Spotify</a>
+            <a class="btn btn-outline" href="https://podcasts.apple.com/us/podcast/resumo-de-ia-por-nélio-castro/id6848936711" target="_blank" rel="noopener" aria-label="Seguir no Apple Podcasts o podcast Resumo de IA (abre em nova aba)"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M5.34 0A5.328 5.328 0 000 5.34v13.32A5.328 5.328 0 005.34 24h13.32A5.328 5.328 0 0024 18.66V5.34A5.328 5.328 0 0018.66 0zm6.525 2.568c2.336 0 4.448.902 6.056 2.587 1.224 1.272 1.912 2.619 2.264 4.392.12.59.12 2.2.007 2.864a8.506 8.506 0 01-3.24 5.296c-.608.46-2.096 1.261-2.336 1.261-.088 0-.096-.091-.056-.46.072-.592.144-.715.48-.856.536-.224 1.448-.874 2.008-1.435a7.644 7.644 0 002.008-3.536c.208-.824.184-2.656-.048-3.504-.728-2.696-2.928-4.792-5.624-5.352-.784-.16-2.208-.16-3 0-2.728.56-4.984 2.76-5.672 5.528-.184.752-.184 2.584 0 3.336.456 1.832 1.64 3.512 3.192 4.512.304.2.672.408.824.472.336.144.408.264.472.856.04.36.03.464-.056.464-.056 0-.464-.176-.896-.384l-.04-.03c-2.472-1.216-4.056-3.274-4.632-6.012-.144-.706-.168-2.392-.03-3.04.36-1.74 1.048-3.1 2.192-4.304 1.648-1.737 3.768-2.656 6.128-2.656zm.134 2.81c.409.004.803.04 1.106.106 2.784.62 4.76 3.408 4.376 6.174-.152 1.114-.536 2.03-1.216 2.88-.336.43-1.152 1.15-1.296 1.15-.023 0-.048-.272-.048-.603v-.605l.416-.496c1.568-1.878 1.456-4.502-.256-6.224-.664-.67-1.432-1.064-2.424-1.246-.64-.118-.776-.118-1.448-.008-1.02.167-1.81.562-2.512 1.256-1.72 1.704-1.832 4.342-.264 6.222l.413.496v.608c0 .336-.027.608-.06.608-.03 0-.264-.16-.512-.36l-.034-.011c-.832-.664-1.568-1.842-1.872-2.997-.184-.698-.184-2.024.008-2.72.504-1.878 1.888-3.335 3.808-4.019.41-.145 1.133-.22 1.814-.211zm-.13 2.99c.31 0 .62.06.844.178.488.253.888.745 1.04 1.259.464 1.578-1.208 2.96-2.72 2.254h-.015c-.712-.331-1.096-.956-1.104-1.77 0-.733.408-1.371 1.112-1.745.224-.117.534-.176.844-.176zm-.011 4.728c.988-.004 1.706.349 1.97.97.198.464.124 1.932-.218 4.302-.232 1.656-.36 2.074-.68 2.356-.44.39-1.064.498-1.656.288h-.003c-.716-.257-.87-.605-1.164-2.644-.341-2.37-.416-3.838-.218-4.302.262-.616.974-.966 1.97-.97z"/></svg> Seguir no Apple Podcasts</a>
+            <a class="btn btn-outline" href="https://www.youtube.com/playlist?list=PLCTRTXWdTjjI" target="_blank" rel="noopener" aria-label="Seguir no YouTube Podcasts o podcast Resumo de IA (abre em nova aba)"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg> Seguir no YouTube Podcasts</a>
           </div>
         </div>
-        <div class="player-card" id="podcast-player" aria-live="polite">
-          <span class="eyebrow">Episódio mais recente</span>
-          <h3 class="ep-title" id="ep-title">Carregando episódios…</h3>
-          <p class="ep-meta" id="ep-meta"></p>
-          <audio id="ep-audio" controls preload="none" hidden></audio>
-          <ol class="ep-list" id="ep-list" aria-label="Episódios anteriores"></ol>
+        <div class="podcast-listen">
+          <div class="spotify-embed">
+            <iframe title="Player do Spotify com os episódios do Resumo de IA" src="https://open.spotify.com/embed/show/5sxLMiF1CgZj4JcHJIzVu1?utm_source=generator" width="100%" height="352" frameborder="0" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+          </div>
+          <div class="ep-card" id="podcast-episodes" hidden>
+            <h3 class="eyebrow">Episódios mais recentes</h3>
+            <ol class="ep-list" id="ep-list"></ol>
+          </div>
         </div>
       </div>
     </section>
@@ -283,6 +287,12 @@
         <a class="btn btn-lime" href="https://www.instagram.com/neliocastro/" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3" fill="currentColor"/></svg> Siga no Instagram</a>
         <a class="btn btn-dark" href="https://www.linkedin.com/in/neliocastro/" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3v-11zm6.5 0h3.8v1.5h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1v5.45h-4v-4.83c0-1.15-.02-2.63-1.6-2.63-1.6 0-1.85 1.25-1.85 2.55v4.91h-4v-11z"/></svg> Siga no LinkedIn</a>
       </div>
+      <nav class="footer-podcast" aria-label="Podcast Resumo de IA">
+        <span class="footer-label">Podcast Resumo de IA</span>
+        <a href="https://open.spotify.com/show/5sxLMiF1CgZj4JcHJIzVu1" target="_blank" rel="noopener">Spotify</a>
+        <a href="https://podcasts.apple.com/us/podcast/resumo-de-ia-por-nélio-castro/id6848936711" target="_blank" rel="noopener">Apple Podcasts</a>
+        <a href="https://www.youtube.com/playlist?list=PLCTRTXWdTjjI" target="_blank" rel="noopener">YouTube Podcasts</a>
+      </nav>
       <p class="footer-meta">© 2026 Nélio Castro · Palestrante &amp; Consultor em IA · palestranteneliocastro.com.br</p>
     </div>
   </footer>

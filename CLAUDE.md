@@ -1,7 +1,7 @@
 # CLAUDE.md — palestranteneliocastro.com.br
 
 Site pessoal de Nélio Castro, palestrante e consultor em IA: página única estática (HTML, CSS, JS, sem build)
-com duas funções serverless e páginas de campanha em pastas próprias em `guias/` (ex. `/guias/widget`, D-012), publicada na Vercel a partir do GitHub. Dono: Nélio. Fuso: America/Bahia (UTC-3).
+com uma função serverless (o espelho do feed) e páginas de campanha em pastas próprias em `guias/` (ex. `/guias/widget`, D-012), publicada na Vercel a partir do GitHub. Dono: Nélio. Fuso: America/Bahia (UTC-3).
 Responda em português do Brasil.
 
 > ⚠️ Site público com o nome, a imagem e os contatos do Nélio. Tudo que vai para `main` entra em produção
@@ -63,4 +63,4 @@ Os docs descrevem. Se código, memória e docs divergirem, **pare e avise**: nã
   preview e domínio pelo navegador do Nélio.
 - DNS no registro.br: depois de ativar o modo avançado, a zona fica ~30 min "em transição"; a propagação levou
   ~1h50 (P-03). Só mexa em DNS com aprovação explícita.
-- Cache: `/podcast/feed.xml` e `/api/podcast` ficam em cache na borda (5 e 30 min).
+- Cache: `/podcast/feed.xml` fica 5 min em cache na borda; a lista de episódios da home lê esse endereço.

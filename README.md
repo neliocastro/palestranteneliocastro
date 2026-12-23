@@ -16,9 +16,8 @@ Documentação do projeto: [`CLAUDE.md`](CLAUDE.md) (índice), [`memoria.md`](me
 |---|---|
 | `index.html` | Todo o conteúdo do site |
 | `styles.css` | Tokens do NEXORA e estilos |
-| `main.js` | Player do podcast |
+| `main.js` | Lista dos 2 episódios mais recentes, lida de `/podcast/feed.xml` |
 | `api/podcast-feed.js` | Espelho corrigido do feed em `/podcast/feed.xml` |
-| `api/podcast.js` | Função da Vercel que lê o feed RSS do Resumo de IA e devolve os episódios |
 | `img/` | Fotos (WebP) e imagem de compartilhamento (`og-nelio-castro.jpg`) |
 | `vercel.json` | Cabeçalhos de segurança e cache |
 
@@ -33,11 +32,11 @@ Para trocar, procure e substitua no `index.html`:
 
 ## Podcast Resumo de IA
 
-A seção do podcast lê o feed RSS no servidor e mostra o episódio mais recente
-com player e os anteriores em lista. Para trocar o feed (por exemplo, quando o
-feed definitivo estiver pronto), crie na Vercel a variável de ambiente
-`PODCAST_FEED_URL` com a nova URL e faça um redeploy. Sem a variável, usa o
-feed atual do muse.ai. A lista é atualizada a cada 30 minutos.
+A seção do podcast tem os botões Spotify, Apple Podcasts e YouTube Podcasts, o player
+embutido do Spotify e os 2 episódios mais recentes, lidos no navegador do
+espelho `/podcast/feed.xml`. Episódio novo no feed aparece sozinho (o espelho
+fica até 5 minutos em cache). Para trocar o feed de origem, mude
+`PODCAST_SOURCE_FEED` na Vercel e faça um redeploy.
 
 ## Espelho do feed do podcast
 

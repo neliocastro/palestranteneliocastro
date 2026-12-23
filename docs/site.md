@@ -4,7 +4,7 @@ Ordem das seções e tema de fundo (NEXORA, alternando): hero (escuro) › sobre
 podcast (creme) › galeria (escuro) › redes (creme) › FAQ (creme) › contato (escuro) › rodapé (creme).
 
 - **Cabeçalho** (fixo no topo): nome, menu e, à direita, ícones do Instagram e do LinkedIn (abrem em nova aba)
-  ao lado do botão "Contratar palestra". No celular o menu some e os ícones ficam, menores (34 px até 440 px,
+  ao lado do botão "Contratar palestra", que fica sem seta (pedido do Nélio em 2026-12-22). No celular o menu some e os ícones ficam, menores (34 px até 440 px,
   32 px até 370 px); só somem abaixo de 330 px, onde não cabem.
 - **Hero**: título com marca-texto, texto de apoio ("...como usar dados e IA no dia a dia e no ambiente de
   trabalho"), botões "Contratar palestra" (vai para o contato) e "Ver temas", e destaques (30+ anos, Rede Bahia
@@ -13,8 +13,14 @@ podcast (creme) › galeria (escuro) › redes (creme) › FAQ (creme) › conta
   em `img/nelio-castro-retrato-ilustracao.webp`, 4:5, sem filtro de CSS (D-013). Texto e etiquetas com o cargo
   "Especialista em Dados & IA e Gerente de Produtos Digitais" (D-010).
 - **Temas**: quatro cursos e palestras numerados 01 a 04 (D-010). O título aparece em maiúsculas por CSS.
-- **Podcast**: capa, player do episódio mais recente e lista dos anteriores, vindos de `/api/podcast`.
-  O botão "Assinar o feed (RSS)" aponta para `/podcast/feed.xml`.
+- **Podcast** (D-014): logo do podcast igual à capa do Spotify e da Apple (`img/resumo-de-ia-v7.webp`), título "Resumo de IA por Nélio Castro", texto curto,
+  botões "Seguir no Spotify", "Seguir no Apple Podcasts" e "Seguir no YouTube Podcasts" (playlist do podcast; nova aba), os três
+  com contorno, sem destaque, e com os logos oficiais das plataformas (Simple Icons, CC0) em monocromático
+  (pedidos do Nélio em 2026-12-22), player do Spotify
+  (largura fluida, 352 px de altura) e cartão com os 2 episódios mais recentes de `/podcast/feed.xml` (data, título,
+  descrição de até 160 caracteres e "Ouvir episódio", que abre o áudio do episódio). O cartão nasce escondido e só
+  aparece se o feed carregar. Menu "Podcast" leva a `#podcast`.
+- **Rodapé**: botões do Instagram e do LinkedIn e a linha "Podcast Resumo de IA" com Spotify, Apple Podcasts e YouTube Podcasts.
 - **Redes**: botões "Siga no Instagram" e "Siga no LinkedIn" (D-005). Repetidos no rodapé.
 - **Contato**: botão "Fale comigo no WhatsApp" e linha com o e-mail (D-004).
 - Responsivo: menu some abaixo de 1080 px; colunas viram uma abaixo de 900 px; botões ocupam a largura
@@ -49,6 +55,13 @@ Mudou o comportamento? Atualize o cenário e o teste no mesmo commit. Rodar: `no
 | C-17 | a página `/guias/widget` carrega | o script do Web Analytics aparece uma vez, a home não tem analytics e não há número de WhatsApp | `tests/widget.test.js::C-17` |
 | C-18 | o `vercel.json` muda | `cleanUrls` e o rewrite `/podcast/feed.xml` continuam lá | `tests/widget.test.js::C-18` |
 | C-19 | alguém abre a página no computador ou no celular | o cabeçalho mostra os ícones do Instagram e do LinkedIn antes de "Contratar palestra", com nova aba e aria-label | `tests/home.test.js::C-19` |
+| C-20 | alguém abre a seção Podcast | título, texto, logo e os botões Spotify, Apple Podcasts e YouTube Podcasts (playlist), nessa ordem, em nova aba | `tests/home.test.js::C-20` |
+| C-21 | a seção carrega no celular ou no computador | o player do Spotify ocupa 100% da largura da coluna, sem rolagem horizontal | `tests/home.test.js::C-21` |
+| C-22 | a página é publicada | não há episódio escrito no HTML; a lista nasce escondida e é preenchida de `/podcast/feed.xml` | `tests/home.test.js::C-22` |
+| C-23 | o feed traz episódios em qualquer ordem | aparecem os 2 mais recentes, do novo para o antigo, com descrição curta e link https | `tests/home.test.js::C-23` |
+| C-24 | o feed vem vazio | a lista fica vazia e escondida | `tests/home.test.js::C-24` |
+| C-25 | alguém usa o menu ou o rodapé | "Podcast" leva à seção; o rodapé tem Spotify, Apple Podcasts e YouTube Podcasts | `tests/home.test.js::C-25` |
+| C-26 | textos da seção e do rodapé | sem travessão | `tests/home.test.js::C-26` |
 | C-06 | a origem do feed falha | `/podcast/feed.xml` responde 502 com texto simples | **sem teste** |
-| C-07 | `/api/podcast` falha | a seção mostra "Novos episódios toda manhã" e o link do feed | **sem teste** |
+| C-07 | `/podcast/feed.xml` falha na home | o cartão de episódios continua escondido; botões e player seguem na tela, sem erro | `tests/home.test.js::C-22` e `::C-24` (o fetch em si é conferido no navegador) |
 | C-08 | alguém abre a página | o número de WhatsApp não aparece escrito, só no link do botão | **sem teste** |
