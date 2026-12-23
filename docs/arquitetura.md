@@ -32,6 +32,8 @@
 - **YouTube** (`youtube-nocookie.com`): vídeo embutido em `/guias/widget`, com link de reserva. Em `/guias/widget`, o botão "Seguir no YouTube Podcasts" aponta para a playlist do podcast (https://www.youtube.com/playlist?list=PLCTRTXWdTjjI); a home e o rodapé usam o mesmo rótulo e a mesma playlist (D-014, 2026-12-21).
 - **Spotify** e **Apple Podcasts**: botões "Seguir" do podcast na home e em `/guias/widget`. Na home há também o
   player embutido do Spotify (`open.spotify.com/embed/show/5sxLMiF1CgZj4JcHJIzVu1`).
+- **Simple Icons** (CC0, simpleicons.org): logos de Spotify, Apple Podcasts e YouTube copiados como SVG embutido nos
+  botões do podcast da home. Sem dependência npm.
 - **Vercel Web Analytics**: contagem de acessos das páginas de campanha (filtro `requestPath eq '/guias/<palavra>'`). Precisa estar ativado no painel
   (projeto › Analytics › Enable); sem isso a página abre, só não conta.
 - **Vercel**: hospedagem e certificado HTTPS automático do domínio.

@@ -15,7 +15,8 @@ podcast (creme) › galeria (escuro) › redes (creme) › FAQ (creme) › conta
 - **Temas**: quatro cursos e palestras numerados 01 a 04 (D-010). O título aparece em maiúsculas por CSS.
 - **Podcast** (D-014): logo do podcast igual à capa do Spotify e da Apple (`img/resumo-de-ia-v7.webp`), título "Resumo de IA por Nélio Castro", texto curto,
   botões "Seguir no Spotify", "Seguir no Apple Podcasts" e "Seguir no YouTube Podcasts" (playlist do podcast; nova aba), os três
-  com contorno, sem destaque (pedido do Nélio em 2026-12-22), player do Spotify
+  com contorno, sem destaque, e com os logos oficiais das plataformas (Simple Icons, CC0) em monocromático
+  (pedidos do Nélio em 2026-12-22), player do Spotify
   (largura fluida, 352 px de altura) e cartão com os 2 episódios mais recentes de `/podcast/feed.xml` (data, título,
   descrição de até 160 caracteres e "Ouvir episódio", que abre o áudio do episódio). O cartão nasce escondido e só
   aparece se o feed carregar. Menu "Podcast" leva a `#podcast`.
