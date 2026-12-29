@@ -53,6 +53,8 @@ Histórico vivo de decisões e aprendizados. Só o que ajuda a continuidade: sem
   página é um HTML autocontido que o Nélio entrega pronto: não redesenhar nem mudar o conteúdo. A contagem de
   acessos é o script do Vercel Web Analytics dentro da própria página; a home não carrega analytics, para não
   contar em dobro. Pedido do Nélio em 2026-12-19 (a primeira versão em `/widget` nunca foi a produção).
+  `/guias/grill-me` (2026-12-28) foi montada pelo Claude Code, a pedido dele, sobre o padrão da `/guias/widget`, com
+  o texto do prompt enviado por ele.
 
 - **D-013 (2026-12-19)** A foto da seção Sobre é o retrato do Nélio em ilustração duotone, feito por ele no
   muse.ai no estilo 1 do NEXORA (creme e verde-lima sobre #0C1110), recortado em 4:5. A imagem fica sem o filtro

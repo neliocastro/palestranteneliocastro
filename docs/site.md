@@ -30,6 +30,9 @@ podcast (creme) › galeria (escuro) › redes (creme) › FAQ (creme) › conta
 - **`/guias/widget`**: roteiro "widget no iOS com Claude" (6 passos, 5 prompts copiáveis, vídeo do YouTube com link
   "Abrir no YouTube", fechamento com Instagram e LinkedIn, bloco do podcast com "Seguir no Spotify", "Seguir no
   Apple Podcasts" e "Seguir no YouTube Podcasts"). Arquivo `guias/widget/index.html`, entregue pronto pelo Nélio: não redesenhar.
+- **`/guias/grill-me`**: prompt de sabatina "Grill Me" (texto enviado pelo Nélio em 2026-12-28, palavra por palavra), botão
+  "Copiar prompt" com confirmação e o mesmo fechamento da `/guias/widget`, com botões "Seguir no ...". Página montada
+  pelo Claude Code a pedido dele. Arquivo `guias/grill-me/index.html`.
 - Próxima palavra: criar `guias/<palavra>/index.html` no padrão de `docs/campanhas.md` e acrescentar os cenários aqui.
 
 ## Cenários (spec do comportamento)
@@ -62,6 +65,9 @@ Mudou o comportamento? Atualize o cenário e o teste no mesmo commit. Rodar: `no
 | C-24 | o feed vem vazio | a lista fica vazia e escondida | `tests/home.test.js::C-24` |
 | C-25 | alguém usa o menu ou o rodapé | "Podcast" leva à seção; o rodapé tem Spotify, Apple Podcasts e YouTube Podcasts | `tests/home.test.js::C-25` |
 | C-26 | textos da seção e do rodapé | sem travessão | `tests/home.test.js::C-26` |
+| C-27 | alguém abre `/guias/grill-me` e toca em "Copiar prompt" | o prompt completo vai para a área de transferência e o botão mostra "Copiado" | `tests/grill-me.test.js::C-27` (a cópia em si é conferida no navegador) |
+| C-28 | a página `/guias/grill-me` mostra o fechamento | Instagram, LinkedIn, Spotify, Apple Podcasts e YouTube Podcasts com os links oficiais | `tests/grill-me.test.js::C-28` |
+| C-29 | a página `/guias/grill-me` carrega | Web Analytics uma vez, sem travessão e sem número de WhatsApp | `tests/grill-me.test.js::C-29` |
 | C-06 | a origem do feed falha | `/podcast/feed.xml` responde 502 com texto simples | **sem teste** |
 | C-07 | `/podcast/feed.xml` falha na home | o cartão de episódios continua escondido; botões e player seguem na tela, sem erro | `tests/home.test.js::C-22` e `::C-24` (o fetch em si é conferido no navegador) |
 | C-08 | alguém abre a página | o número de WhatsApp não aparece escrito, só no link do botão | **sem teste** |
