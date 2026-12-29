@@ -4,7 +4,7 @@
 - Página única estática: `index.html`, `styles.css`, `main.js`, imagens em `img/` (WebP; `og-nelio-castro.jpg`
   para compartilhamento). Sem build e sem dependências npm.
 - Páginas de campanha (D-012): uma pasta por palavra com um `index.html` autocontido (fontes e estilos
-  embutidos). Ficam em `guias/`: hoje `guias/widget/index.html` → `/guias/widget`. Cada uma carrega `/_vercel/insights/script.js`.
+  embutidos). Ficam em `guias/`: hoje `guias/widget/index.html` → `/guias/widget` e `guias/grill-me/index.html` → `/guias/grill-me`. Cada uma carrega `/_vercel/insights/script.js`.
 - Fontes: Google Fonts (Anton, Inter Tight e JetBrains Mono nas datas do podcast e no rodapé), carregadas no `<head>`.
 - `main.js`: lista dos 2 episódios mais recentes, lida no navegador de `/podcast/feed.xml` (D-014).
 - Funções serverless da Vercel (Node, CommonJS, `fetch` nativo) em `api/`.
