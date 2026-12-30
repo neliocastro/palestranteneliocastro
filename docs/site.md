@@ -6,6 +6,7 @@ podcast (creme) › galeria (escuro) › redes (creme) › FAQ (creme) › conta
 - **Cabeçalho** (fixo no topo): nome, menu e, à direita, ícones do Instagram e do LinkedIn (abrem em nova aba)
   ao lado do botão "Contratar palestra", que fica sem seta (pedido do Nélio em 2026-12-22). No celular o menu some e os ícones ficam, menores (34 px até 440 px,
   32 px até 370 px); só somem abaixo de 330 px, onde não cabem.
+- **Títulos**: h1 e h2 da home em Anton maiúsculo com marca-texto lime (D-015); h3 e FAQ em Inter Tight 800.
 - **Hero**: título com marca-texto, texto de apoio ("...como usar dados e IA no dia a dia e no ambiente de
   trabalho"), botões "Contratar palestra" (vai para o contato) e "Ver temas", e destaques (30+ anos, Rede Bahia
   com o cargo, ESPM).
