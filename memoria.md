@@ -73,8 +73,9 @@ Histórico vivo de decisões e aprendizados. Só o que ajuda a continuidade: sem
   `docs/operacao.md` + `.agent-work/` (local) + `.gitignore`.
 - **D-015 (2026-12-30)** Títulos grandes da home (h1 e h2) em Anton maiúsculo, como nas páginas de `guias/`,
   em vez de Inter Tight 800 (altera esse ponto do D-002). Títulos menores (cartões dos temas, episódios, FAQ) e
-  texto seguem em Inter Tight. A entrelinha é 1,2 para o marca-texto não cobrir a linha de cima. Escolha do
-  Nélio em 2026-12-30.
+  texto seguem em Inter Tight. Linhas mais longas preenchendo a coluna,
+  entrelinha 1,08 e tamanho calculado pela linha mais longa (`--fit` em cada título do `index.html`; título novo
+  ou texto alterado precisa de novo valor). Escolha do Nélio em 2026-12-30.
 
 ---
 
