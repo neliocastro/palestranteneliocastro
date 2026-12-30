@@ -17,7 +17,7 @@ Histórico vivo de decisões e aprendizados. Só o que ajuda a continuidade: sem
 - **D-001 (2026-12-18)** Site estático de página única, sem build, com funções serverless só onde precisa de
   servidor. Motivo: simples de manter e de publicar na Vercel a partir do GitHub.
 - **D-002 (2026-12-18)** Visual pelo design system NEXORA (creme e preto esverdeado alternando por seção,
-  marca-texto lime, Inter Tight 800 maiúsculo, Anton nos números, violeta nas etiquetas). O wireframe
+  marca-texto lime, Anton nos títulos e números (D-015 trocou a Inter Tight 800 dos títulos grandes), violeta nas etiquetas). O wireframe
   "Site palestrante Nélio Castro" definiu o conteúdo; o NEXORA, o visual.
 - **D-003 (2026-12-18)** Hospedagem na Vercel (plano Hobby), deploy automático: `main` = produção,
   outras branches = preview. Domínio: palestranteneliocastro.com.br.
@@ -71,6 +71,10 @@ Histórico vivo de decisões e aprendizados. Só o que ajuda a continuidade: sem
 - **D-009 (2026-12-18)** Estrutura de documentação pelo Framework de Contexto: `CLAUDE.md` (índice) +
   `memoria.md` + `docs/pendencias.md` + `docs/decisoes/` + `docs/arquitetura.md` + `docs/site.md` +
   `docs/operacao.md` + `.agent-work/` (local) + `.gitignore`.
+- **D-015 (2026-12-30)** Títulos grandes da home (h1 e h2) em Anton maiúsculo, como nas páginas de `guias/`,
+  em vez de Inter Tight 800 (altera esse ponto do D-002). Títulos menores (cartões dos temas, episódios, FAQ) e
+  texto seguem em Inter Tight. A entrelinha é 1,2 para o marca-texto não cobrir a linha de cima. Escolha do
+  Nélio em 2026-12-30.
 
 ---
 

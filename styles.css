@@ -112,17 +112,17 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 
 /* Título com marca-texto (HighlightHeadline) */
 .headline {
-  font-family: var(--font-sans);
-  font-weight: 800;
+  font-family: var(--font-display);
+  font-weight: 400;
   text-transform: uppercase;
-  letter-spacing: -0.03em;
-  line-height: 0.98;
+  letter-spacing: 0.005em;
+  line-height: 1.2; /* folga para o marca-texto não cobrir a linha de cima */
   font-size: clamp(40px, 6vw, 80px);
   margin: var(--space-3) 0 var(--space-6);
 }
 .headline-sm { font-size: clamp(32px, 4.2vw, 56px); margin-top: 0; }
 .headline .line { display: block; }
-.headline .line + .line { margin-top: 6px; }
+.headline .line + .line { margin-top: 4px; }
 .headline mark {
   background: var(--lime);
   color: var(--on-lime);

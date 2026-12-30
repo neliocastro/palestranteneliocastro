@@ -5,7 +5,7 @@ Site de Nélio Castro, palestrante e consultor em IA. Página única, estática
 
 Visual baseado no design system **NEXORA**: fundos que alternam entre creme
 (`#FBF3E8`) e preto esverdeado (`#0C1110`), marca-texto lime (`#B8DD10`) atrás
-das linhas de destaque, títulos em Inter Tight 800 maiúsculo, números em Anton
+das linhas de destaque, títulos grandes e números em Anton maiúsculo, texto em Inter Tight
 e etiquetas em violeta.
 
 Documentação do projeto: [`CLAUDE.md`](CLAUDE.md) (índice), [`memoria.md`](memoria.md) e [`docs/`](docs/).
