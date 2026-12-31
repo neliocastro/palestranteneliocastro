@@ -8,7 +8,7 @@ podcast (creme) › galeria (escuro) › redes (creme) › FAQ (creme) › conta
   32 px até 370 px); só somem abaixo de 330 px, onde não cabem.
 - **Títulos**: h1 e h2 da home em Anton maiúsculo (D-015); h3 e FAQ em Inter Tight 800.
   Destaque do título (D-016): no fundo claro, marca-texto lime recortada à mão, menor que o texto, com o texto em
-  preto; no fundo escuro, sem bloco, só a palavra em lime. Etiquetas e datas em Inter Tight.
+  preto; no fundo escuro, sem bloco, só a palavra em lime (menos o título do topo, que leva a marca-texto cobrindo as letras). Etiquetas e datas em Inter Tight.
 - **Hero**: título com marca-texto, texto de apoio ("...como usar dados e IA no dia a dia e no ambiente de
   trabalho"), botões "Contratar palestra" (vai para o contato) e "Ver temas", e destaques (30+ anos, Rede Bahia
   com o cargo, ESPM).

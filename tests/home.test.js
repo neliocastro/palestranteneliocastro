@@ -109,6 +109,7 @@ test("C-30: marca-texto recortada só no fundo claro; no escuro o destaque é te
   assert.match(css, /\[data-theme="dark"\] \.headline mark \{ color: var\(--accent-text\); \}/);
   assert.match(css, /\[data-theme="dark"\] \.headline mark::before \{ content: none; \}/);
   assert.ok(!css.includes("JetBrains") && !html.includes("JetBrains"));
+  assert.match(css, /\.hero \.headline mark::before \{ content: ""; inset: -0\.06em/);
 });
 
 test("C-31: guias seguem o mesmo destaque do NEXORA e não usam fonte mono nas etiquetas", () => {
