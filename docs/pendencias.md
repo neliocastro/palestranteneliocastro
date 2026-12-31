@@ -5,7 +5,7 @@
 > (decisão → `memoria.md`; procedimento → `operacao.md`). Revisado em 2026-12-28 (página `/guias/grill-me`). Antes: 2026-12-23 (últimas mudanças: botão "Seguir no YouTube Podcasts" em /guias/widget; seção Podcast da home, D-014, em produção desde 2026-12-23).
 
 ## Pendências
-- **NEXORA novo** (Nélio): publicado em 2026-12-31 (PR 15, D-016). Conferir no computador e no celular.
+- **NEXORA novo** (Nélio): publicado em 2026-12-31 (PRs 15 e 17, D-016). Conferir no computador e no celular.
 - **Variável antiga** (Nélio): `PODCAST_FEED_URL` deixou de ser usada com a seção Podcast nova (no ar desde 2026-12-23); se
   existir na Vercel, pode ser apagada.
 - **Aviso de certificado no domínio** (Nélio): em 2026-12-21 o Kaspersky do computador dele mostrou "certificado
