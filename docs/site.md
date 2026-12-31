@@ -6,7 +6,9 @@ podcast (creme) › galeria (escuro) › redes (creme) › FAQ (creme) › conta
 - **Cabeçalho** (fixo no topo): nome, menu e, à direita, ícones do Instagram e do LinkedIn (abrem em nova aba)
   ao lado do botão "Contratar palestra", que fica sem seta (pedido do Nélio em 2026-12-22). No celular o menu some e os ícones ficam, menores (34 px até 440 px,
   32 px até 370 px); só somem abaixo de 330 px, onde não cabem.
-- **Títulos**: h1 e h2 da home em Anton maiúsculo com marca-texto lime (D-015); h3 e FAQ em Inter Tight 800.
+- **Títulos**: h1 e h2 da home em Anton maiúsculo (D-015); h3 e FAQ em Inter Tight 800.
+  Destaque do título (D-016): no fundo claro, marca-texto lime recortada à mão, menor que o texto, com o texto em
+  preto; no fundo escuro, sem bloco, só a palavra em lime. Etiquetas e datas em Inter Tight.
 - **Hero**: título com marca-texto, texto de apoio ("...como usar dados e IA no dia a dia e no ambiente de
   trabalho"), botões "Contratar palestra" (vai para o contato) e "Ver temas", e destaques (30+ anos, Rede Bahia
   com o cargo, ESPM).
@@ -69,6 +71,8 @@ Mudou o comportamento? Atualize o cenário e o teste no mesmo commit. Rodar: `no
 | C-27 | alguém abre `/guias/grill-me` e toca em "Copiar prompt" | o prompt completo vai para a área de transferência e o botão mostra "Copiado" | `tests/grill-me.test.js::C-27` (a cópia em si é conferida no navegador) |
 | C-28 | a página `/guias/grill-me` mostra o fechamento | Instagram, LinkedIn, Spotify, Apple Podcasts e YouTube Podcasts com os links oficiais | `tests/grill-me.test.js::C-28` |
 | C-29 | a página `/guias/grill-me` carrega | Web Analytics uma vez, sem travessão e sem número de WhatsApp | `tests/grill-me.test.js::C-29` |
+| C-30 | um título tem destaque | no claro, bloco lime recortado atrás do texto preto; no escuro, texto lime sem bloco | `tests/home.test.js::C-30` |
+| C-31 | alguém abre um guia | mesmo destaque do NEXORA da home e etiquetas em Inter Tight | `tests/home.test.js::C-31` |
 | C-06 | a origem do feed falha | `/podcast/feed.xml` responde 502 com texto simples | **sem teste** |
 | C-07 | `/podcast/feed.xml` falha na home | o cartão de episódios continua escondido; botões e player seguem na tela, sem erro | `tests/home.test.js::C-22` e `::C-24` (o fetch em si é conferido no navegador) |
 | C-08 | alguém abre a página | o número de WhatsApp não aparece escrito, só no link do botão | **sem teste** |

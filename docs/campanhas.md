@@ -29,8 +29,8 @@ nem confundir com pastas que o Nélio já usa. No repo, uma pasta só,
 Mesma anatomia da página WIDGET, que é a referência:
 
 1. Chrome superior: `@neliocastro` à esquerda, tag da marca à direita.
-2. Capa editorial: kicker em mono, título Anton grande com uma palavra
-   destacada em lime, subtítulo direto, assinatura e tempo de leitura.
+2. Capa editorial: kicker em Inter Tight, título Anton grande com uma palavra
+   destacada com a marca-texto recortada do NEXORA (no fundo escuro, texto lime sem bloco), subtítulo direto, assinatura e tempo de leitura.
 3. Faixa de fatos: três pontos curtos que resumem a promessa.
 4. Conteúdo principal em seções numeradas (01, 02, 03...), alternando
    fundo claro `#FBF3E8` e escuro `#0C1110`, um acento por seção.
@@ -52,8 +52,8 @@ Mesma anatomia da página WIDGET, que é a referência:
 7. Rodapé simples com nome e Instagram.
 
 Regras de texto e design: tom direto do Nélio, sem travessões, sem
-frase genérica de IA, sem prometer cadência de postagem. Fontes Anton,
-Inter Tight e JetBrains Mono embutidas em woff2 (subset latino, página
+frase genérica de IA, sem prometer cadência de postagem. Etiquetas e botões em Inter Tight; JetBrains Mono só
+em prompt ou código (D-016). Fontes embutidas em woff2 (subset latino, página
 final perto de 200 KB). Mobile primeiro: quem chega vem do Instagram,
 no celular.
 
