@@ -42,3 +42,4 @@ Vercel › Deployments › deploy anterior de Production › Instant Rollback. D
 | 2026-12-23 | `2adf8af` | palestranteneliocastro.com.br | seção Podcast nova (PR 7, D-014): botões Spotify, Apple Podcasts e YouTube Podcasts com os links certos, player do Spotify, 2 episódios lidos do feed (22/12 e 21/12), capa v7, rodapé com os três links, cabeçalho sem seta, sem rolagem lateral; feed e `/guias/widget` 200 |
 | 2026-12-28 | `8faade8` | palestranteneliocastro.com.br | página `/guias/grill-me` (PR 11): conferidos no domínio o título e o texto do prompt; deploy da Vercel com sucesso |
 | 2026-12-30 | `3dfa173` | palestranteneliocastro.com.br | títulos da home em Anton (PR 13, D-015); conferido o topo da home no domínio pelo Chrome |
+| 2026-12-31 | `9028c6c` | palestranteneliocastro.com.br | home e guias no NEXORA atual (PR 15, D-016); deploy da Vercel concluído; falta conferir no navegador |
