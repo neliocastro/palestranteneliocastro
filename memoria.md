@@ -77,6 +77,12 @@ Histórico vivo de decisões e aprendizados. Só o que ajuda a continuidade: sem
   entrelinha 1,08 e tamanho calculado pela linha mais longa (`--fit` em cada título do `index.html`; título novo
   ou texto alterado precisa de novo valor). Escolha do Nélio em 2026-12-30.
 
+- **D-016 (2026-12-31)** Home alinhada à versão atual do NEXORA (pedido do Nélio): marca-texto recortada à mão e
+  menor que o texto no fundo claro; no fundo escuro o destaque é texto lime sem bloco (altera o marca-texto do
+  D-015); etiqueta violeta do hero em pílula; datas dos episódios e rótulo do rodapé em Inter Tight (o NEXORA deixa
+  a JetBrains Mono para prompt e código). Regras só de post (um acento por slide, pílula em maiúsculas, avatar) não
+  valem para o site. As páginas de `guias/` não mudaram (D-012).
+
 ---
 
 ## Decisões rejeitadas

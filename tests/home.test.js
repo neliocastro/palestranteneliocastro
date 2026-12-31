@@ -103,3 +103,10 @@ test("C-26: textos da seção e do rodapé sem travessão", () => {
   const rodape = html.match(/<footer[\s\S]*?<\/footer>/)[0];
   assert.ok(!/[—–]/.test(secao + rodape));
 });
+
+test("C-30: marca-texto recortada só no fundo claro; no escuro o destaque é texto lime", () => {
+  assert.match(css, /\.headline mark::before \{[^}]*clip-path: polygon\(/);
+  assert.match(css, /\[data-theme="dark"\] \.headline mark \{ color: var\(--accent-text\); \}/);
+  assert.match(css, /\[data-theme="dark"\] \.headline mark::before \{ content: none; \}/);
+  assert.ok(!css.includes("JetBrains") && !html.includes("JetBrains"));
+});
