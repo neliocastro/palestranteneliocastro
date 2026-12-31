@@ -43,3 +43,4 @@ Vercel › Deployments › deploy anterior de Production › Instant Rollback. D
 | 2026-12-28 | `8faade8` | palestranteneliocastro.com.br | página `/guias/grill-me` (PR 11): conferidos no domínio o título e o texto do prompt; deploy da Vercel com sucesso |
 | 2026-12-30 | `3dfa173` | palestranteneliocastro.com.br | títulos da home em Anton (PR 13, D-015); conferido o topo da home no domínio pelo Chrome |
 | 2026-12-31 | `9028c6c` | palestranteneliocastro.com.br | home e guias no NEXORA atual (PR 15, D-016); deploy da Vercel concluído; falta conferir no navegador |
+| 2026-12-31 | `af88c21` | palestranteneliocastro.com.br | marca-texto no título do topo da home e em "Grill Me" (PR 17); deploy da Vercel concluído; falta conferir no navegador |
