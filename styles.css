@@ -144,6 +144,9 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 [data-theme="dark"] .headline mark { color: var(--accent-text); }
 [data-theme="dark"] .headline mark { padding: 0; margin-left: 0; } /* sem bloco, sem respiro em volta */
 [data-theme="dark"] .headline mark::before { content: none; }
+/* Exceção pedida pelo Nélio: o título do topo leva a marca-texto também no escuro, cobrindo as letras inteiras */
+.hero .headline mark { color: var(--on-lime); padding: 0 0.1em; margin-left: -0.1em; }
+.hero .headline mark::before { content: ""; inset: -0.06em -0.03em -0.02em; }
 
 .lead { font-size: 20px; line-height: 1.55; color: var(--ink-muted); max-width: 540px; margin: 0 0 var(--space-6); }
 .body-text { font-size: 18px; line-height: 1.7; color: var(--ink-muted); margin: 0 0 var(--space-4); max-width: 640px; }

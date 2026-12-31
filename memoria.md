@@ -83,6 +83,9 @@ Histórico vivo de decisões e aprendizados. Só o que ajuda a continuidade: sem
   a JetBrains Mono para prompt e código). Regras só de post (um acento por slide, pílula em maiúsculas, avatar) não
   valem para o site. No mesmo dia o Nélio autorizou levar só o visual (marca-texto e etiquetas, sem tocar no texto)
   às páginas `/guias/widget` e `/guias/grill-me`, como exceção à D-012, que segue valendo para o resto.
+  Depois de publicado, o Nélio pediu a marca-texto também no título do topo (hero), mesmo no fundo escuro, com o
+  bloco cobrindo as letras inteiras. Os outros títulos em fundo escuro seguem só em texto lime.
+  No `/guias/grill-me` a marca-texto fica atrás do título inteiro, "Grill Me" (pedido dele).
 
 ---
 
