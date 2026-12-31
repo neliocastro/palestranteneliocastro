@@ -72,6 +72,7 @@ Mudou o comportamento? Atualize o cenário e o teste no mesmo commit. Rodar: `no
 | C-28 | a página `/guias/grill-me` mostra o fechamento | Instagram, LinkedIn, Spotify, Apple Podcasts e YouTube Podcasts com os links oficiais | `tests/grill-me.test.js::C-28` |
 | C-29 | a página `/guias/grill-me` carrega | Web Analytics uma vez, sem travessão e sem número de WhatsApp | `tests/grill-me.test.js::C-29` |
 | C-30 | um título tem destaque | no claro, bloco lime recortado atrás do texto preto; no escuro, texto lime sem bloco | `tests/home.test.js::C-30` |
+| C-31 | alguém abre um guia | mesmo destaque do NEXORA da home e etiquetas em Inter Tight | `tests/home.test.js::C-31` |
 | C-06 | a origem do feed falha | `/podcast/feed.xml` responde 502 com texto simples | **sem teste** |
 | C-07 | `/podcast/feed.xml` falha na home | o cartão de episódios continua escondido; botões e player seguem na tela, sem erro | `tests/home.test.js::C-22` e `::C-24` (o fetch em si é conferido no navegador) |
 | C-08 | alguém abre a página | o número de WhatsApp não aparece escrito, só no link do botão | **sem teste** |

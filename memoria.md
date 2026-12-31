@@ -81,7 +81,8 @@ Histórico vivo de decisões e aprendizados. Só o que ajuda a continuidade: sem
   menor que o texto no fundo claro; no fundo escuro o destaque é texto lime sem bloco (altera o marca-texto do
   D-015); etiqueta violeta do hero em pílula; datas dos episódios e rótulo do rodapé em Inter Tight (o NEXORA deixa
   a JetBrains Mono para prompt e código). Regras só de post (um acento por slide, pílula em maiúsculas, avatar) não
-  valem para o site. As páginas de `guias/` não mudaram (D-012).
+  valem para o site. No mesmo dia o Nélio autorizou levar só o visual (marca-texto e etiquetas, sem tocar no texto)
+  às páginas `/guias/widget` e `/guias/grill-me`, como exceção à D-012, que segue valendo para o resto.
 
 ---
 

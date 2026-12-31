@@ -110,3 +110,12 @@ test("C-30: marca-texto recortada só no fundo claro; no escuro o destaque é te
   assert.match(css, /\[data-theme="dark"\] \.headline mark::before \{ content: none; \}/);
   assert.ok(!css.includes("JetBrains") && !html.includes("JetBrains"));
 });
+
+test("C-31: guias seguem o mesmo destaque do NEXORA e não usam fonte mono nas etiquetas", () => {
+  for (const g of ["widget", "grill-me"]) {
+    const p = fs.readFileSync(path.join(raiz, "guias", g, "index.html"), "utf8");
+    assert.match(p, /h1 \.hl::before\{[^}]*clip-path:polygon\(/);
+    assert.match(p, /\.closing h2 \.hl\{color:var\(--lime\)\}/);
+    assert.ok(!p.includes("JetBrains"));
+  }
+});
